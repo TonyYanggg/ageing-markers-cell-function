@@ -1,4 +1,4 @@
-pmid,doi,pmcid,screening_stage,AI_recommendation,reason_to_check,primary_url
+﻿pmid,doi,pmcid,screening_stage,AI_recommendation,reason_to_check,primary_url
 42814314,10.1007/s13770-026-00841-1,,abstract,retain_for_full_text,Coated scaffold; distinguish human MSC osteogenesis from vascular results in animals.,https://pubmed.ncbi.nlm.nih.gov/42814314/
 40999615,10.2174/011574888x372692250918112149,,abstract,retain_for_full_text,Separate cord serum alone from crocin combination; stemness transcription and expansion endpoints.,https://pubmed.ncbi.nlm.nih.gov/40999615/
 40313215,10.1089/rej.2024.0085,,abstract,retain_for_full_text,"Priority for ageing question: verify stress/exposure order, proliferation assay and unit pairing. Publisher lists two supplements.",https://pubmed.ncbi.nlm.nih.gov/40313215/
@@ -112,3 +112,11 @@ pmid,doi,pmcid,screening_stage,AI_recommendation,reason_to_check,primary_url
 39195868,10.1038/s44161-022-00083-z,PMC11358026,abstract,exclude_pending_review,"Clinical hUCMSC-conditioned-medium infusions, not a human blood-derived culture intervention in fibroblasts/MSCs; retain as adjacent clinical context only.",https://pubmed.ncbi.nlm.nih.gov/39195868/
 39404427,10.3390/cells13191665,PMC11475221,abstract,exclude_pending_review,hUC-MSC secretome/microglia study; no direct blood-product intervention or eligible target-cell model.,https://pubmed.ncbi.nlm.nih.gov/39404427/
 39640920,10.1016/j.reth.2024.11.005,PMC11617409,abstract,adjacent_function_only_pending_review,Full text: PL was used during hUC-MSC production; fibroblast assays received PL-free MSC-conditioned medium and wound outcomes were in pigs. No direct eligible contrast.,https://pmc.ncbi.nlm.nih.gov/articles/PMC11617409/
+39708161,10.1007/s00402-024-05732-5,,abstract,secondary_source_proposed,"PubMed publication type is Review; surgical decompression overview, no original human-cell culture experiment.",https://pubmed.ncbi.nlm.nih.gov/39708161/
+39795932,10.3390/ijms26010075,PMC11719573,abstract,exclude_pending_review,Cord-plasma/MSC sEVs tested in LPS-challenged A549 and THP-1 lines; target cells outside scope.,https://pubmed.ncbi.nlm.nih.gov/39795932/
+39859952,10.3390/life15010012,,abstract,adjacent_function_only_pending_review,"Full-text route used: HPL source pooled from six expired concentrates; processing comparison in UC-MSCs, no ageing context.",https://pubmed.ncbi.nlm.nih.gov/39859952/
+39904054,10.1088/1748-605X/adb22e,,abstract,adjacent_function_only_pending_review,Abstract says hPL was shared in 3D/2D UC-MSC EV manufacture; no hPL-specific contrast or ageing outcome.,https://pubmed.ncbi.nlm.nih.gov/39904054/
+40002922,10.3390/biomedicines13020509,PMC11853043,abstract,secondary_source_proposed,Narrative review of MSC manufacturing for knee OA; secondary source.,https://pubmed.ncbi.nlm.nih.gov/40002922/
+40013174,10.7759/cureus.78044,PMC11862980,abstract,adjacent_function_only_pending_review,"Full text: routine WJ/UCB-MSC expansion with HPL/FBS; HPL donor source unreported, no ageing endpoint.",https://pubmed.ncbi.nlm.nih.gov/40013174/
+40110859,10.1021/acsnano.5c02532,,abstract,adjacent_product_profile_pending_review,Abstract: HPL vs FBS changes EV manufacturing and angiogenic potency; no ageing marker or aging-deficit model.,https://pubmed.ncbi.nlm.nih.gov/40110859/
+40162879,10.1080/08977194.2025.2484614,,abstract,adjacent_function_only_pending_review,Full text: healthy venipuncture platelet lysate tested on hUC-MSCs; no ageing context or ageing marker.,https://pubmed.ncbi.nlm.nih.gov/40162879/
