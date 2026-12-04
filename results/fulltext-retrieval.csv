@@ -111,7 +111,7 @@
 39668886,PMC11635000,publisher_full_text_checked,,https://www.rpthjournal.org/article/S2475-0379(24)00313-3/fulltext
 33393414,,primary_methods_or_results_checked,,https://www.tandfonline.com/doi/full/10.1080/09537104.2020.1856356
 39561911,,publisher_abstract_and_indexed_methods_results_snippets; full_text_and_supplements_not_retrieved,,https://www.sciencedirect.com/science/article/pii/S0887233324002030; https://pubmed.ncbi.nlm.nih.gov/39561911/
-41886168,,publisher_abstract_erratum_listed,,https://link.springer.com/article/10.1007/s10863-026-10105-1
+41886168,,Springer_abstract_and_methods_checked_2026-12-04; main_article_subscription_restricted; correction_text_and_supplement_files_inaccessible; full_text_not_retrieved,,https://link.springer.com/article/10.1007/s10863-026-10105-1; https://link.springer.com/article/10.1007/s10863-026-10113-1; https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157364
 23364774,,publisher_pdf_checked,,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/term.1704#page=1
 35881053,PMC9336502,primary_full_text_checked,,https://pmc.ncbi.nlm.nih.gov/articles/PMC9336502/
 38255245,PMC10813006,primary_full_text_checked,,https://www.mdpi.com/2227-9059/12/1/140
@@ -1035,3 +1035,4 @@ DOI:10.1101/2020.06.15.152140,,peer_reviewed_version_full_text_checked; same stu
 8789556,,abstract_sufficient_to_route_adjacent; full_text_not_sought,,https://pubmed.ncbi.nlm.nih.gov/8789556/
 9686819,,abstract_sufficient_to_route_adjacent; full_text_not_sought,,https://pubmed.ncbi.nlm.nih.gov/9686819/
 991436,,abstract_sufficient_to_route_adjacent; full_text_not_sought,,https://pubmed.ncbi.nlm.nih.gov/991436/
+34075069,PMC8169703,PMC_and_publisher_full_text_scope_and_key_results_checked_2026-12-04; supplementary_tables_not_checked,,https://pmc.ncbi.nlm.nih.gov/articles/PMC8169703/; https://www.nature.com/articles/s41598-021-90174-x; https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157364
