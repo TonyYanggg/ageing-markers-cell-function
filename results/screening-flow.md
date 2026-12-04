@@ -8,11 +8,11 @@ flowchart TD
     B --> S1["Duplicate resolution pending: 5"]
     B --> S2["Identifier alias: 55"]
     B --> S3["Record assessed abstract: 8,080"]
-    B --> S4["Record assessed full text: 949"]
+    B --> S4["Record assessed full text: 950"]
     B --> S5["Record assessed review metadata: 603"]
     B --> S6["Record assessed species metadata: 266"]
     B --> S7["Record assessed title: 433"]
-    B --> S8["Record assessed title only: 9,257"]
+    B --> S8["Record assessed title only: 9,256"]
 ```
 
 Working citation count after exact identifier aliases: 19,593.

@@ -2290,7 +2290,7 @@ PMID:20404026,title_only,exclude_proposed,"Cord blood CD133-positive cell transf
 PMID:20441056,title_only,exclude_proposed,Dibenzyl trisulphide intervention.,https://pubmed.ncbi.nlm.nih.gov/20441056/
 PMID:20446924,title_only,exclude_proposed,Transcription factor binding at P53 promoter.,https://pubmed.ncbi.nlm.nih.gov/20446924/
 PMID:20517892,title_only,exclude_proposed,Ascorbate as the varied exposure in fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/20517892/
-PMID:20525429,title_only,exclude_proposed,HSP27-altered MSC transplantation in stroke model.,https://pubmed.ncbi.nlm.nih.gov/20525429/
+PMID:20525429,full_text,include,"Official full-text HTML confirms a human umbilical-cord-serum versus FCS culture comparison in human umbilical-cord MSCs, with explicit senescence/state readouts and in-vitro cell-count/differentiation outcomes. Keep animal transplantation endpoints separate; donor pairing and several assay denominators are unreported.",https://journals.sagepub.com/doi/10.3727/096368910X507204
 PMID:20550525,title_only,exclude_proposed,Oncogenic Ras in NIH3T3 cells.,https://pubmed.ncbi.nlm.nih.gov/20550525/
 PMID:20551052,title_only,exclude_proposed,Pancreatic cancer epigenetics with circulating markers.,https://pubmed.ncbi.nlm.nih.gov/20551052/
 PMID:20562737,title_only,exclude_proposed,Sirolimus and calcineurin inhibitor nephrotoxicity.,https://pubmed.ncbi.nlm.nih.gov/20562737/
