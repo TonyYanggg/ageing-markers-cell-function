@@ -749,7 +749,7 @@ PMID:36382136,title_only,exclude_proposed,Narrative review of hair interventions
 PMID:36555583,title_only,exclude_proposed,Clinical reproductive therapeutic overview.,https://pubmed.ncbi.nlm.nih.gov/36555583/
 PMID:36613807,title_only,exclude_proposed,Murine lupus cell therapy.,https://pubmed.ncbi.nlm.nih.gov/36613807/
 PMID:36623449,title_only,exclude_proposed,Host response to administered cells.,https://pubmed.ncbi.nlm.nih.gov/36623449/
-PMID:36672185,title_only,exclude_proposed,Hematopoietic recipient exposed to plasma or placental EVs.,https://pubmed.ncbi.nlm.nih.gov/36672185/
+PMID:36672185,full_text,adjacent,"Official full text confirms that cord blood plasma-derived exosomes and placenta-MSC conditioned-medium exosomes were tested on human umbilical-cord-blood CD34+ hematopoietic stem/progenitor cells. Expansion and colony-forming outcomes are relevant adjacent product/function evidence, but the recipient is a hematopoietic cell rather than a prespecified fibroblast/MSC, and no ageing-associated marker or ageing model was studied.",https://www.mdpi.com/2073-4409/12/2/250; https://pubmed.ncbi.nlm.nih.gov/36672185/
 PMID:36818194,title_only,exclude_proposed,Septic mice and cord MSC treatment.,https://pubmed.ncbi.nlm.nih.gov/36818194/
 PMID:37075679,abstract,adjacent,Original abstract. Lyophilized human platelet lysate was compared with iron-fortified calf serum for cord tissue MSCs. The reported mixed lymphocyte and tri-lineage assays assess cell function without a separately measured ageing endpoint.,https://pubmed.ncbi.nlm.nih.gov/37075679/
 PMID:37127610,title_only,exclude_proposed,Murine neuroinflammation after perivascular cells.,https://pubmed.ncbi.nlm.nih.gov/37127610/
@@ -803,7 +803,7 @@ PMID:40919374,title_only,exclude_proposed,"Tumour-targeted bispecific therapy, o
 PMID:40986507,title_only,exclude_proposed,Systematic review of clinical cell therapy.,https://pubmed.ncbi.nlm.nih.gov/40986507/
 PMID:41073545,abstract,exclude_proposed,Primary abstract confirms migration experiments used mouse lung myofibroblasts and tissue effects used neonatal rats. Human cord blood is the source of product only.,https://pubmed.ncbi.nlm.nih.gov/41073545/
 PMID:41101911,title_only,exclude_proposed,Orthobiologics overview.,https://pubmed.ncbi.nlm.nih.gov/41101911/
-PMID:41200960,title_only,exclude_proposed,Hematopoietic recipients rather than fibroblasts or MSCs.,https://pubmed.ncbi.nlm.nih.gov/41200960/
+PMID:41200960,full_text,adjacent,"Official Taylor & Francis full-text PDF and PubMed abstract confirm human platelet lysate tested on G-CSF-mobilized peripheral-blood HSPCs, with cell expansion, colony-forming capacity, and HSPC state/homing proxies. The recipient is hematopoietic rather than a prespecified fibroblast/MSC, there is no ageing model or ageing-marker panel, and CXCR4 expression is not a direct homing assay; retain as adjacent evidence only.",https://www.tandfonline.com/doi/pdf/10.1080/09537104.2025.2577969; https://pubmed.ncbi.nlm.nih.gov/41200960/
 PMID:41246053,abstract,exclude_proposed,Post-arthroscopy clinical outcomes; no eligible culture comparison reported.,https://pubmed.ncbi.nlm.nih.gov/41246053/
 PMID:41490942,title_only,exclude_proposed,Cell-derived EVs in mouse COPD.,https://pubmed.ncbi.nlm.nih.gov/41490942/
 PMID:41546791,title_only,exclude_proposed,Cord MSC therapy for hepatic disease.,https://pubmed.ncbi.nlm.nih.gov/41546791/
