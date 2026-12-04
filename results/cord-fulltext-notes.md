@@ -217,3 +217,13 @@ Research Square DOI 10.21203/rs.3.rs-10500999/v1、PMID 11074061、11493759、22
 - **未解决的预印本**：DOI 10.21203/rs.3.rs-10500999/v1 的索引摘要提及 hUC-MSC 活力/集落及糖尿病大鼠结局，但当前检索环境无法打开 Sciety/Research Square 全文，PRP 供体/物种来源及细胞实验对照不明；不作范围定案。 [索引摘要](https://labs.sciety.org/articles/by?article_doi=10.21203%2Frs.3.rs-10500999%2Fv1)
 
 本批没有新取得完整全文，也没有新增证据表研究、对比、测量或标记—功能链接。43103941 的 miR/Bax/Bcl-2 不能按现有摘要称作衰老标记；人细胞读数与大鼠创面结果分属不同模型，不能据此判定标记—功能关系或相反方向。所有暂定结论仍待人工签核。
+
+
+## ITER-327: final outstanding CORD abstracts and PRP source check
+
+- PMID [7778590](https://pubmed.ncbi.nlm.nih.gov/7778590/): prenatal Smith-Lemli-Opitz diagnosis from amniotic-fluid sterols, amniocytes and maternal/cord blood; no target-cell blood-product culture intervention. Adjacent developmental diagnostic context only.
+- PMID [8789556](https://pubmed.ncbi.nlm.nih.gov/8789556/): observational GRO-alpha/CXCL1 measurement across amniotic, maternal and fetal compartments. Cord-plasma GRO-alpha correlated with neonatal neutrophil count (r=0.67), but this is a developmental/inflammatory association rather than an ageing-marker response to a culture intervention. Adjacent evidence only.
+- PMID [9686819](https://pubmed.ncbi.nlm.nih.gov/9686819/): HCS-deficiency family report; maternal antenatal biotin, cord-plasma biotin and cultured amniocyte/fibroblast enzyme diagnosis. Clinical developmental/metabolic evidence, outside the primary intervention scope.
+- PMID [991436](https://pubmed.ncbi.nlm.nih.gov/991436/): prenatal fucosidosis diagnosis using amniotic fluid/cells and postnatal cord-blood confirmation; diagnostic developmental enzymology, outside the primary intervention scope.
+- PMID [38296140](https://pubmed.ncbi.nlm.nih.gov/38296140/): publisher-indexed text confirms adult versus cord PRP and human gingival/dermal fibroblast proliferation/migration, but its Introduction only argues that at least 10 samples per source would be needed for a conclusive evaluation and says “a large number” were collected. The actual enrolled n is not established by the accessible excerpt. Full text and donor-unit pairing remain unverified; no ageing-marker/function link is extracted. [Publisher page](https://www.sciencedirect.com/science/article/abs/pii/S0141813024006536)
+- DOI [10.21203/rs.3.rs-10500999/v1](https://doi.org/10.21203/rs.3.rs-10500999/v1): indexed abstract mentions hUC-MSC viability/colony assays and diabetic-rat outcomes, but the full text and PRP source remain unavailable in this retrieval session. Keep unresolved.

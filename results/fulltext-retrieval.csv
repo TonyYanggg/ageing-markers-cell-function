@@ -1015,7 +1015,7 @@ DOI:10.1101/2020.06.15.152140,,peer_reviewed_version_full_text_checked; same stu
 17321690,,publisher_indexed_abstract_and_methods_snippets_checked; complete_article_not_accessible; adjacent_due_to_mouse_xenograft_endpoint,,https://www.sciencedirect.com/science/article/pii/S0305417906002506
 36760757,,full_text_pdf_checked_via_public_copy; unrelated_endothelial_recipient_adjacent,,https://doi.org/10.2147/IJN.S393890; https://pdfs.semanticscholar.org/4856/9a6c91d435b2c8318b9ed6f104a619d2332c.pdf
 27401663,PMC4960398,verified_repository_html; primary_full_text_checked,,https://pmc.ncbi.nlm.nih.gov/articles/PMC4960398/
-38296140,,PubMed_abstract_and_Elsevier_indexed_Methods_snippets; full_text_not_retrieved,,https://pubmed.ncbi.nlm.nih.gov/38296140/; https://www.sciencedirect.com/science/article/abs/pii/S0141813024006536
+38296140,,PubMed_abstract_and_Elsevier_indexed_Introduction_snippet_checked_2026-12-04; full_text_not_retrieved; indexed_intro_says_at_least_10_samples_per_source_needed_for_conclusive_comparison_but_does_not_report_actual_enrollment_n,,https://pubmed.ncbi.nlm.nih.gov/38296140/; https://www.sciencedirect.com/science/article/abs/pii/S0141813024006536
 41444423,PMC12800062,Verified open-access primary full text and screened on 2026-12-04; mouse-only recipient models; excluded from primary human-cell scope.,,https://pmc.ncbi.nlm.nih.gov/articles/PMC12800062/
 37891219,PMC10611812,Published full text checked via public PDF copy on 2026-12-04; official PMC route presented recaptcha; underlying data available from corresponding author on request.,,https://pubmed.ncbi.nlm.nih.gov/37891219/; https://pmc.ncbi.nlm.nih.gov/articles/PMC10611812/; https://www.terapiecelulara.ro/wp-content/uploads/2023/10/DOC-20231028-WA0016.pdf; https://www.researchsquare.com/article/rs-3263126/v1
 ,,official_open_full_text_checked_online_2026-12-04; routed_adjacent_outside_primary_cell_scope,,https://www.mdpi.com/2073-4409/9/6/1472
@@ -1031,3 +1031,7 @@ DOI:10.1101/2020.06.15.152140,,peer_reviewed_version_full_text_checked; same stu
 40502938,PMC12151567,"Open PMC full text checked for clinical case/intervention scope; single-patient clinical cell/secretome therapy, no qualifying blood-product culture comparison",,https://pmc.ncbi.nlm.nih.gov/articles/PMC12151567/
 40585956,PMC12203129,"Open PMC full text checked for recipient/intervention scope; hUC-MSC transplantation in rats and rat platelet outcomes, outside primary human-cell culture scope",,https://pmc.ncbi.nlm.nih.gov/articles/PMC12203129/
 40765122,PMC13150817,Open PMC full text checked; cord-plasma versus older-donor-plasma EVs tested in human endothelial cells and aged mice; relevant adjacent senescence/function evidence but target cell type outside protocol scope,,https://pmc.ncbi.nlm.nih.gov/articles/PMC13150817/
+7778590,,abstract_sufficient_to_route_adjacent; full_text_not_sought,,https://pubmed.ncbi.nlm.nih.gov/7778590/
+8789556,,abstract_sufficient_to_route_adjacent; full_text_not_sought,,https://pubmed.ncbi.nlm.nih.gov/8789556/
+9686819,,abstract_sufficient_to_route_adjacent; full_text_not_sought,,https://pubmed.ncbi.nlm.nih.gov/9686819/
+991436,,abstract_sufficient_to_route_adjacent; full_text_not_sought,,https://pubmed.ncbi.nlm.nih.gov/991436/
