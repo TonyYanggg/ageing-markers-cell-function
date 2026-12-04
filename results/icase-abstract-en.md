@@ -1,0 +1,9 @@
+# When do cellular ageing markers track function after exposure to human blood products?
+
+**Interim evidence map for Cambridge iCASE discussion**
+
+Human blood-derived culture supplements may alter both cellular ageing markers and cell performance. We are mapping studies in human fibroblast and mesenchymal stromal cell models to assess whether the two classes of readout agree within matched experimental contrasts and whether marker responses predict function across independent donors.
+
+We archived searches in PubMed and Europe PMC and charted blood-product provenance, recipient cells, assay type, timing and biological units. The interim map contains one matched group comparison in which greater expansion at passage 5 was accompanied by more senescence-associated β-galactosidase staining and a lower relative telomere index. In a separate cord plasma comparison, a lower β-galactosidase signal coincided with a lower viable-cell fraction. The interpretation depends on how the marker signal was normalized. We also identified a platelet lysate comparison with greater mineralization and less adipogenic lipid accumulation, illustrating how the functional endpoint can change the evaluation of the same culture condition. The current register contains no qualifying donor-level association or independent prediction. Screening and human adjudication remain in progress. [Evidence and source locations](directional-screen.md)
+
+For the iCASE project, this evidence map informs the choice of complementary readouts for culture-condition comparisons. A prespecified functional endpoint and a molecular ageing measure linked to the same recipient donors, culture conditions and sampling times would allow a direct assessment of predictive value. A separate set of donors would then show whether the relationship generalises.
