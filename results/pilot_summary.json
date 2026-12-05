@@ -1,30 +1,30 @@
 {
   "status": "pilot_only_not_final_search",
-  "study_register_rows": 221,
-  "contrast_rows": 245,
-  "measurement_rows": 599,
-  "link_assessment_rows": 262,
+  "study_register_rows": 222,
+  "contrast_rows": 247,
+  "measurement_rows": 602,
+  "link_assessment_rows": 263,
   "study_screen_status_counts": {
     "adjacent": 51,
     "exclude_primary_scope": 53,
-    "pilot_include": 113,
+    "pilot_include": 114,
     "review_overlap": 3,
     "seed_candidate": 1
   },
   "measurement_role_counts": {
-    "function": 334,
+    "function": 336,
     "product_feature": 65,
-    "recipient_state": 192,
+    "recipient_state": 193,
     "safety_context": 8
   },
   "function_strength_counts": {
-    "direct_cellular_performance": 205,
-    "not_assessed": 7,
+    "direct_cellular_performance": 206,
+    "not_assessed": 8,
     "proximal_proxy": 110,
     "tissue_system_output": 12
   },
   "link_level_counts": {
-    "L0_unlinked": 152,
+    "L0_unlinked": 153,
     "L1_matched_group_response": 107,
     "L2_biological_unit_association": 3
   },
@@ -32,7 +32,7 @@
     "co_response_only": 64,
     "discordant_group_response": 5,
     "supported_concordance": 3,
-    "unresolved": 190
+    "unresolved": 191
   },
   "independent_association_or_prediction_rows": 3,
   "marker_domain_mentions": {
@@ -179,6 +179,7 @@
     "cytokine profile": 1,
     "cytoskeletal_state": 1,
     "developmental versus adult product source": 1,
+    "developmental_state/cell_identity markers (not ageing markers)": 1,
     "differentiation": 1,
     "early ROS": 1,
     "extracellular ATP": 1,
@@ -351,9 +352,11 @@
     "HSPC_expansion": 1,
     "KGN_secretion": 1,
     "Ki67": 2,
+    "MPC_quiescence": 1,
     "MSC chemotaxis": 1,
     "MSC expansion and viability": 1,
     "MSC proliferation": 1,
+    "MSC_generation": 1,
     "MTS": 2,
     "MTS_metabolic_signal": 1,
     "MTT": 7,
@@ -406,7 +409,7 @@
     "clinical wound-area reduction": 1,
     "clinical_wrinkle_improvement": 1,
     "clonogenesis": 1,
-    "clonogenicity": 5,
+    "clonogenicity": 6,
     "cognition": 1,
     "collagen": 1,
     "collagen/elastin production": 1,
@@ -533,6 +536,7 @@
     "mitochondrial_membrane_potential": 1,
     "mouse hair-regeneration outcomes": 1,
     "mouse wound closure": 1,
+    "multilineage_differentiation": 1,
     "murine_fibroblast_scratch_closure": 1,
     "net cell count": 1,
     "net_cell_accumulation": 1,
@@ -563,7 +567,7 @@
     "population_doublings": 4,
     "procollagen": 1,
     "product cytokines": 1,
-    "proliferation": 14,
+    "proliferation": 15,
     "proliferation (title-level only)": 1,
     "proliferation_index": 1,
     "proline_transport": 1,
