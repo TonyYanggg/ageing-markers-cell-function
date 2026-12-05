@@ -22,6 +22,7 @@ def main():
         raise ValueError("Duplicate record IDs in input")
     aliases = {}
     conflicts = set()
+    resolved_families = {}
     for group in read_csv(results / "duplicate-adjudication.csv"):
         members = group["record_ids"].split(";")
         if not set(members) <= citation_ids:
@@ -31,6 +32,11 @@ def main():
             if preferred not in members:
                 raise ValueError(f"Missing canonical record for {group['doi']}")
             aliases.update((key, preferred) for key in members if key != preferred)
+        elif group["decision"] in {"same_publication_family", "same_patent_family"}:
+            preferred = group["preferred_id"]
+            if preferred not in members:
+                raise ValueError(f"Missing canonical record for {group['doi']}")
+            resolved_families.update((key, preferred) for key in members)
         else:
             conflicts.update(members)
 
@@ -46,6 +52,8 @@ def main():
             decision = by_id.get(key, {})
             if key in aliases:
                 stage = "identifier_alias"
+            elif key in resolved_families:
+                stage = "study_family_linked" if key != resolved_families[key] else "study_family_canonical"
             elif key in conflicts:
                 stage = "duplicate_resolution_pending"
             elif decision:
@@ -58,7 +66,7 @@ def main():
             writer.writerow({
                 **{k: citation[k] for k in ("record_id", "title", "search_ids",
                                            "abstract_available", "priority")},
-                "canonical_id": aliases.get(key, key), "progress_status": stage,
+                "canonical_id": aliases.get(key, resolved_families.get(key, key)), "progress_status": stage,
                 "review_stage": decision.get("review_stage", ""),
                 "decision": decision.get("decision", ""), "reason": decision.get("reason", ""),
                 "source": decision.get("source", ""),
