@@ -963,3 +963,8 @@ Wiley 期刊目录为 PMID [26833905](https://pubmed.ncbi.nlm.nih.gov/26833905/)
 ### ITER-362：区分血浆标记物测量与血浆干预（2026-12-05）
 
 PMID [17434146](https://pubmed.ncbi.nlm.nih.gov/17434146/) 报告 Tangier 病患者皮肤成纤维细胞在传代中的增殖下降、DNA 合成减少和 SA-β-gal 增加，但没有血液制品处理，故仅建议排除于主要图谱。PMID [18695223](https://pubmed.ncbi.nlm.nih.gov/18695223/) 报告年龄相关蛋白在人体血浆以及培养成纤维细胞中的变化；人体血浆是被测的生物标本，不是加到细胞上的培养干预，也没有将血浆处理与细胞功能按同一实验单位配对。因此保留为相邻的循环标志物背景，不作为功能改善证据或 marker–function 权重依据。两项决定仍待人工签核，未增加主要证据表记录。
+
+
+### ITER-363：分开临床组织读数、物理 plasma 与培养补充剂（2026-12-05）
+
+PMID [22288389](https://pubmed.ncbi.nlm.nih.gov/22288389/) 是 22 名女性接受 fractional laser、其中一组加外用自体 PRP 的随机临床研究；成纤维细胞和胶原来自治疗后皮肤活检，不是体外细胞培养，故转为相邻临床证据。PMID [31209329](https://pubmed.ncbi.nlm.nih.gov/31209329/) 的“cold atmospheric plasma”是氦气离子化处理，不是血浆，继续建议排除。PMID [31379832](https://pubmed.ncbi.nlm.nih.gov/31379832/) 以 platelet lysate 作为固定制造背景，测试冻融对临床级 BM-MSC 产品质量和免疫抑制功能的影响；摘要没有年龄背景，也没有不同血液制品对照，故转为相邻制造/功能证据。此批未新增 primary marker–function 提取，决定仍待人工签核。
