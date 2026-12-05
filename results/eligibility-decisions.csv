@@ -536,7 +536,7 @@ PMID:1520290,title_only,exclude_proposed,Candidate smooth-muscle gene in senesce
 PMID:1522046,title_only,exclude_proposed,Purine nucleoside or nucleotide treatments.,https://pubmed.ncbi.nlm.nih.gov/1522046/
 PMID:15236767,title_only,exclude_proposed,Hexavalent chromium exposure.,https://pubmed.ncbi.nlm.nih.gov/15236767/
 PMID:15282327,title_only,exclude_proposed,Serum response factor is a transcription factor; kinase mechanism rather than blood source comparison.,https://pubmed.ncbi.nlm.nih.gov/15282327/
-PMID:15342938,title_only,exclude_proposed,Haematopoietic progenitors treated via telomerase modulation.,https://pubmed.ncbi.nlm.nih.gov/15342938/
+PMID:15342938,abstract,adjacent,"Human cord-blood hematopoietic progenitors were genetically manipulated for hTERT/telomerase and expanded serum-free. This is relevant telomere/function context, but not a human blood-derived culture-product intervention in the eligible recipient model.",https://pubmed.ncbi.nlm.nih.gov/15342938/
 PMID:1535104,title_only,exclude_proposed,Photoreceptor differentiation after FGF.,https://pubmed.ncbi.nlm.nih.gov/1535104/
 PMID:15367658,title_only,exclude_proposed,Mouse development and lymphocyte function.,https://pubmed.ncbi.nlm.nih.gov/15367658/
 PMID:15383658,title_only,exclude_proposed,p53-mediated DNA-damage response.,https://pubmed.ncbi.nlm.nih.gov/15383658/
@@ -2369,7 +2369,7 @@ PMID:22573816,title_only,exclude_proposed,Mouse bone resorption regulated by Sch
 PMID:22674610,title_only,exclude_proposed,TGF-beta in murine corneal cells.,https://pubmed.ncbi.nlm.nih.gov/22674610/
 PMID:22683798,abstract,exclude_proposed,iPSC differentiation in defined medium and comparison to primary MSC sources; no cell-free human blood product contrast.,https://pubmed.ncbi.nlm.nih.gov/22683798/
 PMID:22761168,abstract,exclude_proposed,"Fibroblast-generated matrix for embryonic stem cell propagation; crowding and matrix type are varied, not a human blood product.",https://pubmed.ncbi.nlm.nih.gov/22761168/
-PMID:22773133,title_only,exclude_proposed,"Physical low-temperature atmospheric plasma, not blood plasma.",https://pubmed.ncbi.nlm.nih.gov/22773133/
+PMID:22773133,abstract,adjacent,"The intervention is low-temperature microwave-generated atmospheric plasma energy applied to skin cells, not blood plasma. Gene-expression and cell-cycle readouts make it adjacent skin-ageing context only.",https://pubmed.ncbi.nlm.nih.gov/22773133/
 PMID:22869755,title_only,exclude_proposed,Chemotherapy-induced paracrine activity and CDK8.,https://pubmed.ncbi.nlm.nih.gov/22869755/
 PMID:22885230,title_only,exclude_proposed,Intranasal growth factor derivative in mouse Alzheimer model.,https://pubmed.ncbi.nlm.nih.gov/22885230/
 PMID:22941276,title_only,exclude_proposed,Multigenerational liver wound-response epigenetics.,https://pubmed.ncbi.nlm.nih.gov/22941276/
@@ -2516,7 +2516,7 @@ PMID:26382974,title_only,exclude_proposed,Cross-sectional blood Klotho markers i
 PMID:26410618,title_only,exclude_proposed,Aged rat blood as intervention source.,https://pubmed.ncbi.nlm.nih.gov/26410618/
 PMID:26415502,title_only,exclude_proposed,MSC-derived vesicles from rats are applied to HK2 kidney cells.,https://pubmed.ncbi.nlm.nih.gov/26415502/
 PMID:26423653,abstract,await_full_text,"The abstract reports DEP-modified human HDL and senescence in human dermal fibroblasts but does not make the exposure sequence clear enough to distinguish treated HDL applied to cells from direct DEP exposure. Restore to full-text review to verify human HDL provenance, treatment sequence, recipient exposure and senescence assay; do not exclude as adjacent before that check.",https://pubmed.ncbi.nlm.nih.gov/26423653/
-PMID:26424007,title_only,exclude_proposed,Cosmetic facial serum formulation; no evidence of a blood-derived product in the title.,https://pubmed.ncbi.nlm.nih.gov/26424007/
+PMID:26424007,abstract,adjacent,"The tested facial serum is a topical cosmetic formulation containing apple plant-cell extract and other ingredients, not human blood serum. Its senescent-fibroblast metabolic and clinical skin outcomes are adjacent context, outside the blood-derived culture-intervention scope.",https://pubmed.ncbi.nlm.nih.gov/26424007/
 PMID:26432558,abstract,exclude_proposed,FBS was compared with a defined serum-free medium in human BM-MSCs.,https://pubmed.ncbi.nlm.nih.gov/26432558/
 PMID:26446137,title_only,exclude_proposed,Intracellular miR-34a and SIRT1.,https://pubmed.ncbi.nlm.nih.gov/26446137/
 PMID:26447695,title_only,exclude_proposed,Mouse Werner syndrome models.,https://pubmed.ncbi.nlm.nih.gov/26447695/
@@ -2564,7 +2564,7 @@ PMID:24219622,title_only,exclude_proposed,Physical gas plasma or plasma-based fa
 PMID:24265766,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: atmospheric plasma).,https://pubmed.ncbi.nlm.nih.gov/24265766/
 PMID:24313899,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: Oxygen plasma).,https://pubmed.ncbi.nlm.nih.gov/24313899/
 PMID:24377950,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: plasma treatment).,https://pubmed.ncbi.nlm.nih.gov/24377950/
-PMID:25127477,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: cold plasma).,https://pubmed.ncbi.nlm.nih.gov/25127477/
+PMID:25127477,abstract,adjacent,"Helium-generated cold gas plasma was applied to human hepatic stellate cells and intestinal subepithelial myofibroblasts; migration and proliferation were measured. The intervention is physical plasma energy, not a blood-derived product, so retain as adjacent repair context.",https://pubmed.ncbi.nlm.nih.gov/25127477/
 PMID:25183251,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: atmospheric-pressure plasma).,https://pubmed.ncbi.nlm.nih.gov/25183251/
 PMID:25247481,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: plasma-enhanced).,https://pubmed.ncbi.nlm.nih.gov/25247481/
 PMID:25420027,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: atmospheric pressure plasma).,https://pubmed.ncbi.nlm.nih.gov/25420027/
@@ -2760,7 +2760,7 @@ PMID:27902456,title_only,exclude_proposed,Dietary restriction and neuroprotectio
 PMID:28000180,title_only,exclude_proposed,Clinical testosterone treatment and circulating outcomes.,https://pubmed.ncbi.nlm.nih.gov/28000180/
 PMID:28060333,full_text,adjacent,Representative results characterize autologous serum-expanded MSCs and subsequent fibrin constructs. Comparator for faster FBS senescence appears in discussion without a matched primary assay.,https://pmc.ncbi.nlm.nih.gov/articles/PMC5226380/
 PMID:28062505,title_only,exclude_proposed,"Cross-sectional serum electrolytes, lipids and blood pressure.",https://pubmed.ncbi.nlm.nih.gov/28062505/
-PMID:2809102,title_only,exclude_proposed,Young versus older bovine serum.,https://pubmed.ncbi.nlm.nih.gov/2809102/
+PMID:2809102,abstract,adjacent,"Abstract confirms the recipient is human MRC-5 fibroblasts, but the compared supplements are bovine fetal calf serum and serum from cows of different ages; no age-related proliferative difference was detected. Adjacent serum-age context, not a human blood-derived product intervention.",https://pubmed.ncbi.nlm.nih.gov/2809102/
 PMID:28095530,abstract,exclude_proposed,"Conditioned fibroblast growth-factor cosmetic formulation, assessed on human skin in vivo; not human circulating serum.",https://pubmed.ncbi.nlm.nih.gov/28095530/
 PMID:28114277,title_only,exclude_proposed,Myoferlin pathway in hepatocellular carcinoma.,https://pubmed.ncbi.nlm.nih.gov/28114277/
 PMID:28117789,title_only,exclude_proposed,Conditioned medium from mouse embryonic stem cells.,https://pubmed.ncbi.nlm.nih.gov/28117789/
