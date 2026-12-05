@@ -19495,7 +19495,7 @@ PMID:1533283,title,await_full_text,"Title identifies injurin, an inducer of HGF.
 PMID:15604545,abstract,exclude,"Official PubMed abstract states that human skin explants were initially cultured in DMEM with 10% fetal calf serum, then transferred to serum-free keratinocyte medium or feeder coculture. It does not compare a qualifying human blood-derived product and has no ageing-marker/function question.",https://pubmed.ncbi.nlm.nih.gov/15604545/
 PMID:1625449,title,exclude,Title identifies transected rat sciatic nerve tissues.,https://pubmed.ncbi.nlm.nih.gov/1625449/
 PMID:16284088,title,exclude,Title identifies protein expression after renal failure.,https://pubmed.ncbi.nlm.nih.gov/16284088/
-PMID:16420772,title,await_full_text,Patient plasma applied to C3A hepatoma recipients with proliferation and metabolic readouts. Check original and retain as potential adjacent disease-serum evidence.,https://pubmed.ncbi.nlm.nih.gov/16420772/
+PMID:16420772,abstract,adjacent,"The CNKI abstract reports human normal and chronic-severe-hepatitis plasma applied to the C3A human hepatoma line, with MTT/proliferation outcomes. The tumour-derived recipient is outside the prespecified primary fibroblast/MSC set, and no ageing context or recipient ageing marker is reported; retain as adjacent disease-plasma function evidence.",https://pubmed.ncbi.nlm.nih.gov/16420772/
 PMID:16474912,title,exclude,Title identifies perioperative plasma factor profiles in patients.,https://pubmed.ncbi.nlm.nih.gov/16474912/
 PMID:16718788,title,exclude,Title identifies defined bFGF in a rat pancreatitis model.,https://pubmed.ncbi.nlm.nih.gov/16718788/
 PMID:1688916,title,exclude,Title identifies secreted fibronectin from a neuroectodermal line.,https://pubmed.ncbi.nlm.nih.gov/1688916/
@@ -19573,14 +19573,14 @@ PMID:2700396,title,exclude,Title identifies root surface biocompatibility; no ca
 PMID:27030324,title,exclude,Human bronchial morphometry in smoking and COPD.,https://pubmed.ncbi.nlm.nih.gov/27030324/
 PMID:27050091,title,await_full_text,"Odontogenic culture microenvironment, verify whether blood product is directly compared.",https://pubmed.ncbi.nlm.nih.gov/27050091/
 PMID:27122663,title,exclude,Transplanted cells and IL-1 receptor inhibition.,https://pubmed.ncbi.nlm.nih.gov/27122663/
-PMID:2902481,title,await_full_text,Direct psoriasis serum and human fibroblast proliferation in a Lancet letter; original Methods and any molecular endpoint needed.,https://pubmed.ncbi.nlm.nih.gov/2902481/
+PMID:2902481,title,adjacent,The PubMed title identifies psoriasis-patient serum and proliferation of non-psoriatic human fibroblasts. No ageing context or ageing-marker outcome is indicated; retain as title-stage adjacent function-only evidence. The item is indexed as a Letter and its abstract/full text were not retrieved.,https://pubmed.ncbi.nlm.nih.gov/2902481/
 PMID:2907326,title,exclude,Enzyme localization after nerve injury.,https://pubmed.ncbi.nlm.nih.gov/2907326/
 PMID:2983039,title,exclude,Defined FGF and rat PC12 cells.,https://pubmed.ncbi.nlm.nih.gov/2983039/
 PMID:32293354,title,exclude,Gastrointestinal peptides measured around cell transplantation.,https://pubmed.ncbi.nlm.nih.gov/32293354/
 PMID:32748436,abstract,adjacent,"Official PubMed abstract measures TGF-beta1, PDGF-BB, EGF, VEGF and FGF2 secretion in patient-derived PRP aliquots, but reports no treated recipient-cell assay, functional outcome or age/senescence context. Retain as adjacent product-composition evidence; it cannot link product factors to function.",https://pubmed.ncbi.nlm.nih.gov/32748436/
 PMID:32825435,title,exclude,Genetic deletion and chemically induced liver injury.,https://pubmed.ncbi.nlm.nih.gov/32825435/
 PMID:32928296,title,exclude,Genetically modified cell therapy in experimental cirrhosis.,https://pubmed.ncbi.nlm.nih.gov/32928296/
-PMID:32950192,title,await_full_text,"Pulp fibroblast and complement activation, verify donor serum exposure and recipient readouts.",https://pubmed.ncbi.nlm.nih.gov/32950192/
+PMID:32950192,review_metadata,secondary_source_proposed,"PubMed indexes this as a Review. The abstract concerns pulp-fibroblast synthesis/local activation of complement after injury or bacterial stimulation, not a culture intervention with human blood-derived product. Route to secondary-literature triage; not primary evidence.",https://pubmed.ncbi.nlm.nih.gov/32950192/
 PMID:33204278,title,exclude,Conditioned medium in rabbit uterine injury.,https://pubmed.ncbi.nlm.nih.gov/33204278/
 PMID:33468246,title,exclude,Cell therapy and optic injury in adult rats.,https://pubmed.ncbi.nlm.nih.gov/33468246/
 PMID:33510097,title,exclude,Defined genetic growth-factor exposure in rat nerve.,https://pubmed.ncbi.nlm.nih.gov/33510097/
@@ -19621,7 +19621,7 @@ PMID:40918108,title,secondary_source_proposed,Systematic review of adipose MSC t
 PMID:41009676,full_text,adjacent,"Original Methods and results verify heated or unheated human platelet-poor plasma and buffy coat fractions applied to human gingival fibroblasts. RNA expression, IL11 and signalling readouts do not include a matched independent cellular function assay.",https://www.mdpi.com/1422-0067/26/18/9120
 PMID:41023691,title,exclude,Strontium nanoparticles and cell co-treatment in rats.,https://pubmed.ncbi.nlm.nih.gov/41023691/
 PMID:4108598,title,await_full_text,Serum factor study; verify direct human recipient assays and context of RNA migration.,https://pubmed.ncbi.nlm.nih.gov/4108598/
-PMID:41309381,title,await_full_text,"PRP with a botulinum toxin intervention in hair growth; verify donor product, recipient species and isolated matched arms.",https://pubmed.ncbi.nlm.nih.gov/41309381/
+PMID:41309381,abstract,adjacent,"Official abstract reports PRP combined with botulinum toxin A, hair-follicle/dermal-papilla outcomes and inflammatory readouts, plus a mouse arm. It does not establish an ageing/senescence model, eligible primary fibroblast/MSC recipient, or PRP source in the abstract. IL-6/TNF-alpha are treated here as inflammatory, not ageing, markers; retain as adjacent regeneration context only.",https://pubmed.ncbi.nlm.nih.gov/41309381/
 PMID:41347361,title,exclude,Cell-derived microvesicles as the treatment.,https://pubmed.ncbi.nlm.nih.gov/41347361/
 PMID:41421145,title,exclude,MSC pellet implantation as the treatment.,https://pubmed.ncbi.nlm.nih.gov/41421145/
 PMID:41575883,title,exclude,Silk scaffold loaded with growth factors.,https://pubmed.ncbi.nlm.nih.gov/41575883/
