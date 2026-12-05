@@ -1988,7 +1988,7 @@ PMID:19753652,title_only,exclude_proposed,Coenzyme Q10 and oxidative stress in s
 PMID:19773443,title_only,exclude_proposed,Senescence of normal mammary epithelium.,https://pubmed.ncbi.nlm.nih.gov/19773443/
 PMID:19797911,title_only,exclude_proposed,"FGF23, MMPs and cardiovascular disease in kidney patients.",https://pubmed.ncbi.nlm.nih.gov/19797911/
 PMID:19859870,title_only,exclude_proposed,Transfected keratinocyte culture.,https://pubmed.ncbi.nlm.nih.gov/19859870/
-PMID:1991842,title_only,exclude_proposed,Low-density lipoprotein metabolism in healthy men.,https://pubmed.ncbi.nlm.nih.gov/1991842/
+PMID:1991842,abstract,adjacent,"The abstract compares age-stratified plasma LDL kinetics in healthy men and tests cholestyramine in six older participants; fibroblast LDL-receptor binding is an assay, not a fibroblast ageing intervention. Plasma is measured, not administered as a blood-derived culture product; retain as adjacent systemic-ageing context.",https://pubmed.ncbi.nlm.nih.gov/1991842/
 PMID:19933842,title_only,exclude_proposed,Nrf2 and cellular stress resistance in mice.,https://pubmed.ncbi.nlm.nih.gov/19933842/
 PMID:19954038,title_only,exclude_proposed,MSC effects in aged rat kidneys.,https://pubmed.ncbi.nlm.nih.gov/19954038/
 PMID:19959747,title_only,exclude_proposed,ACE inhibitor and endothelial cell survival.,https://pubmed.ncbi.nlm.nih.gov/19959747/
@@ -2301,7 +2301,7 @@ PMID:2066369,title_only,exclude_proposed,Terminin distinction between quiescence
 PMID:20692358,title_only,exclude_proposed,HDAC inhibitor in transformed cells.,https://pubmed.ncbi.nlm.nih.gov/20692358/
 PMID:20692413,title_only,exclude_proposed,Pancreatic progenitor differentiation.,https://pubmed.ncbi.nlm.nih.gov/20692413/
 PMID:20821352,title_only,exclude_proposed,Generation of iPSCs and hepatocyte-like cells.,https://pubmed.ncbi.nlm.nih.gov/20821352/
-PMID:20822369,title_only,exclude_proposed,Natural product telomerase activator intervention.,https://pubmed.ncbi.nlm.nih.gov/20822369/
+PMID:20822369,abstract,adjacent,"The abstract describes a commercial supplement/physician-counselling programme and TA-65 effects on immune-cell proportions/telomere distributions, plus telomerase assays in cultured cells. TA-65 is a small-molecule supplement, not a human blood-derived product; no eligible blood-product culture intervention is tested. Retain as adjacent systemic biomarker context.",https://pubmed.ncbi.nlm.nih.gov/20822369/
 PMID:20852063,title_only,exclude_proposed,"CD34-positive cord blood cells, not a cell-free blood product.",https://pubmed.ncbi.nlm.nih.gov/20852063/
 PMID:20919912,title_only,exclude_proposed,Equine adipose MSC differentiation.,https://pubmed.ncbi.nlm.nih.gov/20919912/
 PMID:20929284,abstract,exclude_proposed,"Compared ECM, oxygen and recombinant FGF, with serum-free chondrogenic differentiation.",https://pubmed.ncbi.nlm.nih.gov/20929284/
@@ -2373,7 +2373,7 @@ PMID:22773133,title_only,exclude_proposed,"Physical low-temperature atmospheric 
 PMID:22869755,title_only,exclude_proposed,Chemotherapy-induced paracrine activity and CDK8.,https://pubmed.ncbi.nlm.nih.gov/22869755/
 PMID:22885230,title_only,exclude_proposed,Intranasal growth factor derivative in mouse Alzheimer model.,https://pubmed.ncbi.nlm.nih.gov/22885230/
 PMID:22941276,title_only,exclude_proposed,Multigenerational liver wound-response epigenetics.,https://pubmed.ncbi.nlm.nih.gov/22941276/
-PMID:22953039,title_only,exclude_proposed,Rhesus macaque age and immune phenotyping.,https://pubmed.ncbi.nlm.nih.gov/22953039/
+PMID:22953039,abstract,adjacent,"The abstract compares innate immune cell phenotypes, stimulated cytokine responses and plasma cytokines in aging rhesus macaques. This is nonhuman observational/functional immune ageing evidence, not a human blood-derived culture intervention in target recipients; retain as adjacent context.",https://pubmed.ncbi.nlm.nih.gov/22953039/
 PMID:2298807,title_only,exclude_proposed,Statin synthesis at different cell proliferative states.,https://pubmed.ncbi.nlm.nih.gov/2298807/
 PMID:23065637,title_only,exclude_proposed,Murine double knockout in neuronal storage disease.,https://pubmed.ncbi.nlm.nih.gov/23065637/
 PMID:23127413,title_only,exclude_proposed,Cultured adult mouse cardiac fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/23127413/
@@ -2515,7 +2515,7 @@ PMID:26359087,title_only,exclude_proposed,Diazoxide-treated endothelial progenit
 PMID:26382974,title_only,exclude_proposed,Cross-sectional blood Klotho markers in smokers.,https://pubmed.ncbi.nlm.nih.gov/26382974/
 PMID:26410618,title_only,exclude_proposed,Aged rat blood as intervention source.,https://pubmed.ncbi.nlm.nih.gov/26410618/
 PMID:26415502,title_only,exclude_proposed,MSC-derived vesicles from rats are applied to HK2 kidney cells.,https://pubmed.ncbi.nlm.nih.gov/26415502/
-PMID:26423653,title_only,exclude_proposed,Diethyl phthalate as test exposure.,https://pubmed.ncbi.nlm.nih.gov/26423653/
+PMID:26423653,abstract,adjacent,"The abstract tests diethyl phthalate toxicity in lipoproteins, macrophages, human dermal fibroblasts and zebrafish, including oxidative/senescent changes. The intervention is an environmental toxicant rather than a human blood-derived culture product; retain as adjacent toxicology context.",https://pubmed.ncbi.nlm.nih.gov/26423653/
 PMID:26424007,title_only,exclude_proposed,Cosmetic facial serum formulation; no evidence of a blood-derived product in the title.,https://pubmed.ncbi.nlm.nih.gov/26424007/
 PMID:26432558,abstract,exclude_proposed,FBS was compared with a defined serum-free medium in human BM-MSCs.,https://pubmed.ncbi.nlm.nih.gov/26432558/
 PMID:26446137,title_only,exclude_proposed,Intracellular miR-34a and SIRT1.,https://pubmed.ncbi.nlm.nih.gov/26446137/
@@ -2769,7 +2769,7 @@ PMID:28122946,abstract,exclude_proposed,Circulating FGF23 association with incid
 PMID:28167238,full_text,include,"Five participants yielded one pre-treatment and one post-treatment serum pool. Early osteogenic signals increased; direct day-16 mineralization did not differ between the two pools, while lipid-droplet staining decreased under adipogenic induction.",https://www.academia.edu/76744036/Serum_from_postmenopausal_women_treated_with_a_by_product_of_olive_oil_extraction_process_stimulates_osteoblastogenesis_and_inhibits_adipogenesis_in_human_mesenchymal_stem_cells_MSC_
 PMID:28173811,title_only,exclude_proposed,Marrow adipocytes as conditioning source for MSCs.,https://pubmed.ncbi.nlm.nih.gov/28173811/
 PMID:28191765,title_only,exclude_proposed,RB and MYC genetic manipulation in human MSCs.,https://pubmed.ncbi.nlm.nih.gov/28191765/
-PMID:28193858,title_only,exclude_proposed,Oxidized vimentin exposed or released by senescent cells.,https://pubmed.ncbi.nlm.nih.gov/28193858/
+PMID:28193858,abstract,adjacent,"The abstract identifies MDA-modified surface vimentin on senescent human fibroblasts and reports elevated circulating modified vimentin in aged accelerated-aging mice. It is biomarker discovery with animal plasma sampling, not a human blood-product culture intervention or matched functional-response study; retain as adjacent marker context.",https://pubmed.ncbi.nlm.nih.gov/28193858/
 PMID:28245070,title_only,exclude_proposed,Murine master circadian clock and NF-kappaB mechanisms.,https://pubmed.ncbi.nlm.nih.gov/28245070/
 PMID:28279229,title_only,exclude_proposed,Umbilical cord MSC treatment of ovarian ageing.,https://pubmed.ncbi.nlm.nih.gov/28279229/
 PMID:28366194,abstract,exclude_proposed,Defined xeno-free medium compared with fetal calf serum; no human blood-derived culture intervention.,https://pubmed.ncbi.nlm.nih.gov/28366194/
