@@ -19561,7 +19561,7 @@ PMID:25736020,title,exclude,Macromolecular crowding as the intervention.,https:/
 PMID:26006200,title,exclude,Cell transplantation is the intervention.,https://pubmed.ncbi.nlm.nih.gov/26006200/
 PMID:26393271,title,exclude,Physical laser patterning and substrate adhesive changes.,https://pubmed.ncbi.nlm.nih.gov/26393271/
 PMID:26439885,title,exclude,Physical atmospheric plasma is the intervention.,https://pubmed.ncbi.nlm.nih.gov/26439885/
-PMID:26464397,title,await_full_text,Pulp fibroblast and complement interaction. Verify serum source and any isolated recipient function contrast.,https://pubmed.ncbi.nlm.nih.gov/26464397/
+PMID:26464397,abstract,exclude_proposed,"Official PubMed abstract confirms human pulp fibroblasts were cultured in serum-free medium and stimulated with bacterial lipoteichoic acid to study complement-mediated bacterial killing. No human blood-derived culture intervention, ageing context or relevant cell-ageing/function comparison is present; exclude from the primary map.",https://pubmed.ncbi.nlm.nih.gov/26464397/
 PMID:26475432,title,exclude,Synthetic elastin receptor ligands as exposure.,https://pubmed.ncbi.nlm.nih.gov/26475432/
 PMID:26721596,title,exclude,Transcriptional control of cardiac fibroblast plasticity.,https://pubmed.ncbi.nlm.nih.gov/26721596/
 PMID:26763584,title,exclude,Cell transplantation in dogs.,https://pubmed.ncbi.nlm.nih.gov/26763584/
@@ -19571,7 +19571,7 @@ PMID:26862470,title,exclude,Canine recipient and cell-sheet transplantation.,htt
 PMID:26906195,title,exclude,Pancreatic inflammation and haematopoietic cells.,https://pubmed.ncbi.nlm.nih.gov/26906195/
 PMID:2700396,title,exclude,Title identifies root surface biocompatibility; no candidate blood product.,https://pubmed.ncbi.nlm.nih.gov/2700396/
 PMID:27030324,title,exclude,Human bronchial morphometry in smoking and COPD.,https://pubmed.ncbi.nlm.nih.gov/27030324/
-PMID:27050091,title,await_full_text,"Odontogenic culture microenvironment, verify whether blood product is directly compared.",https://pubmed.ncbi.nlm.nih.gov/27050091/
+PMID:27050091,full_text,exclude_proposed,"Official PLOS full text identifies embryonic mouse dental mesenchymal cells, with FBS versus knockout serum replacement plus recombinant FGF2/EGF used to retain odontogenic potential. The recipient species is nonhuman and the intervention is not a human blood-derived product; exclude from the primary human-cell map. No ageing-marker or marker-function evidence is extracted.",https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0152893
 PMID:27122663,title,exclude,Transplanted cells and IL-1 receptor inhibition.,https://pubmed.ncbi.nlm.nih.gov/27122663/
 PMID:2902481,title,adjacent,The PubMed title identifies psoriasis-patient serum and proliferation of non-psoriatic human fibroblasts. No ageing context or ageing-marker outcome is indicated; retain as title-stage adjacent function-only evidence. The item is indexed as a Letter and its abstract/full text were not retrieved.,https://pubmed.ncbi.nlm.nih.gov/2902481/
 PMID:2907326,title,exclude,Enzyme localization after nerve injury.,https://pubmed.ncbi.nlm.nih.gov/2907326/
