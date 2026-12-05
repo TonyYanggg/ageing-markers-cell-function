@@ -292,17 +292,17 @@ PMID:7778590,abstract,adjacent,"PubMed abstract describes prenatal Smith-Lemli-O
 PMID:8789556,abstract,adjacent,"PubMed abstract reports GRO-alpha/CXCL1 in amniotic fluid and maternal/fetal plasma, with cord-plasma GRO-alpha correlated with neonatal neutrophil count (r=0.67). This is developmental/inflammatory observation, not a blood-product culture intervention or ageing-marker test; retain as adjacent marker-function context only.",https://pubmed.ncbi.nlm.nih.gov/8789556/
 PMID:9686819,abstract,adjacent,"PubMed abstract describes a family case series of holocarboxylase-synthetase deficiency, maternal antenatal biotin, cord-plasma biotin, and cultured amniocyte/fibroblast enzyme diagnosis. It is a clinical developmental/metabolic intervention, not a human blood-derived culture intervention or ageing study.",https://pubmed.ncbi.nlm.nih.gov/9686819/
 PMID:991436,abstract,adjacent,"PubMed abstract describes prenatal fucosidosis diagnosis using amniotic fluid/cells, family specimens, cultured fibroblasts, and postnatal cord-blood confirmation. It is diagnostic developmental enzymology, not a blood-product culture intervention or ageing-function study.",https://pubmed.ncbi.nlm.nih.gov/991436/
-PMID:1000499,title_only,exclude_proposed,Mouse embryonic fibroblasts exposed to mammary-cell conditioned medium.,https://pubmed.ncbi.nlm.nih.gov/1000499/
+PMID:1000499,abstract,adjacent,The abstract tests dialyzed conditioned media from cultured mammary/tumour cells on quiescent mouse embryo fibroblasts. This is neither a human blood-derived product nor an eligible human fibroblast/MSC recipient; retain only as adjacent growth-factor context.,https://pubmed.ncbi.nlm.nih.gov/1000499/
 PMID:10022839,title_only,exclude_proposed,"Transcription factor complex biochemistry, no eligible blood exposure in title.",https://pubmed.ncbi.nlm.nih.gov/10022839/
 PMID:10028002,title_only,exclude_proposed,Oral calcitriol treatment in children.,https://pubmed.ncbi.nlm.nih.gov/10028002/
-PMID:10028531,title_only,exclude_proposed,Murine recipient and protozoan exposure.,https://pubmed.ncbi.nlm.nih.gov/10028531/
-PMID:10029615,title_only,exclude_proposed,Human intestinal epithelial recipient outside scope.,https://pubmed.ncbi.nlm.nih.gov/10029615/
+PMID:10028531,abstract,adjacent,The abstract examines Trypanosoma cruzi infection and apoptosis in murine fibroblasts. It does not test a human blood-derived culture intervention or an eligible human recipient model; adjacent infection/mechanism context only.,https://pubmed.ncbi.nlm.nih.gov/10028531/
+PMID:10029615,abstract,adjacent,"The intervention is purified disease-associated human serum IgA in a T84 intestinal epithelial co-culture assay; epithelial differentiation/proliferation is the measured outcome. Although human IMR-90 fibroblasts appear as co-culture partners, the study does not test ageing in target fibroblasts/MSC recipients; adjacent immunology context only.",https://pubmed.ncbi.nlm.nih.gov/10029615/
 PMID:10030596,abstract,eligibility_unclear,Plasma fibronectin matrix and human dermal fibroblasts. Check whether eligible matrix comparison varies the blood fraction or only copper.,https://pubmed.ncbi.nlm.nih.gov/10030596/
 PMID:10030665,title_only,exclude_proposed,"Syrian hamster cells, outside human recipient scope.",https://pubmed.ncbi.nlm.nih.gov/10030665/
 PMID:10036801,abstract,exclude_proposed,Titanium surface chemistry uses gas plasma; no qualifying blood product in abstract.,https://pubmed.ncbi.nlm.nih.gov/10036801/
 PMID:10047459,title_only,exclude_proposed,"HPV-derived effector and cellular lifespan, no eligible blood product.",https://pubmed.ncbi.nlm.nih.gov/10047459/
 PMID:10050876,title_only,exclude_proposed,Rat pheochromocytoma model.,https://pubmed.ncbi.nlm.nih.gov/10050876/
-PMID:10063933,title_only,exclude_proposed,Clinical measurement of circulating growth factor in Crohn disease.,https://pubmed.ncbi.nlm.nih.gov/10063933/
+PMID:10063933,abstract,adjacent,"This is an observational comparison of serum VEGF concentrations in paediatric/young-adult inflammatory bowel disease and control groups, not a human blood-derived culture intervention in fibroblasts or MSCs; adjacent biomarker context only.",https://pubmed.ncbi.nlm.nih.gov/10063933/
 PMID:10064736,title_only,exclude_proposed,Porcine LDL receptor variant study.,https://pubmed.ncbi.nlm.nih.gov/10064736/
 PMID:10066747,title_only,exclude_proposed,Prostate carcinoma cell line and autocrine mitogenic signalling.,https://pubmed.ncbi.nlm.nih.gov/10066747/
 PMID:10072697,title_only,exclude_proposed,Alzheimer disease pathophysiology review.,https://pubmed.ncbi.nlm.nih.gov/10072697/
@@ -319,7 +319,7 @@ PMID:10082535,abstract,exclude_proposed,Model is mouse embryonic fibroblasts or 
 PMID:10082667,abstract,exclude_proposed,IL-1 rescue of serum-starved scleroderma fibroblasts; explanatory intervention is IL-1 rather than a qualifying product.,https://pubmed.ncbi.nlm.nih.gov/10082667/
 PMID:10085104,title_only,exclude_proposed,Murine 3T3 preadipocytes and growth hormone.,https://pubmed.ncbi.nlm.nih.gov/10085104/
 PMID:10086358,title_only,exclude_proposed,Cell-cycle inhibitor degradation mechanism without qualifying culture intervention in title.,https://pubmed.ncbi.nlm.nih.gov/10086358/
-PMID:10086885,title_only,exclude_proposed,Lectin exposure during fibroblast adhesion.,https://pubmed.ncbi.nlm.nih.gov/10086885/
+PMID:10086885,abstract,adjacent,"The abstract tests matrix-bound lectins on rat periodontal ligament fibroblast attachment, spreading and migration. It involves neither a human blood-derived culture product nor an eligible human fibroblast/MSC model; adjacent matrix/function context only.",https://pubmed.ncbi.nlm.nih.gov/10086885/
 PMID:10087002,title_only,exclude_proposed,"Vascular smooth muscle recipient, angiotensin receptor drug.",https://pubmed.ncbi.nlm.nih.gov/10087002/
 PMID:10087510,title_only,exclude_proposed,BHK recipient and membrane ganglioside repair.,https://pubmed.ncbi.nlm.nih.gov/10087510/
 PMID:10092798,title_only,exclude_proposed,Dendritic-cell and B-cell study.,https://pubmed.ncbi.nlm.nih.gov/10092798/
