@@ -19492,7 +19492,7 @@ PMID:14481850,title,await_full_text,"Clotted plasma-associated fibroblast migrat
 PMID:15121175,title,exclude,Title identifies a defined peptide motif as the survival intervention.,https://pubmed.ncbi.nlm.nih.gov/15121175/
 PMID:1528391,title,exclude,Title identifies Schwann cell endocytosis in nerve regeneration.,https://pubmed.ncbi.nlm.nih.gov/1528391/
 PMID:1533283,title,await_full_text,"Title identifies injurin, an inducer of HGF. Verify whether the experimental preparation is human blood-derived and applied to human cells.",https://pubmed.ncbi.nlm.nih.gov/1533283/
-PMID:15604545,title,await_full_text,Autologous keratinocyte organ culture; verify culture supplements and any human serum arm separately from recipient origin.,https://pubmed.ncbi.nlm.nih.gov/15604545/
+PMID:15604545,abstract,exclude,"Official PubMed abstract states that human skin explants were initially cultured in DMEM with 10% fetal calf serum, then transferred to serum-free keratinocyte medium or feeder coculture. It does not compare a qualifying human blood-derived product and has no ageing-marker/function question.",https://pubmed.ncbi.nlm.nih.gov/15604545/
 PMID:1625449,title,exclude,Title identifies transected rat sciatic nerve tissues.,https://pubmed.ncbi.nlm.nih.gov/1625449/
 PMID:16284088,title,exclude,Title identifies protein expression after renal failure.,https://pubmed.ncbi.nlm.nih.gov/16284088/
 PMID:16420772,title,await_full_text,Patient plasma applied to C3A hepatoma recipients with proliferation and metabolic readouts. Check original and retain as potential adjacent disease-serum evidence.,https://pubmed.ncbi.nlm.nih.gov/16420772/
@@ -19501,7 +19501,7 @@ PMID:16718788,title,exclude,Title identifies defined bFGF in a rat pancreatitis 
 PMID:1688916,title,exclude,Title identifies secreted fibronectin from a neuroectodermal line.,https://pubmed.ncbi.nlm.nih.gov/1688916/
 PMID:16945031,title,exclude,Title identifies salivary melatonin association and dental disease.,https://pubmed.ncbi.nlm.nih.gov/16945031/
 PMID:17321690,abstract,adjacent,"Publisher-indexed abstract and Materials/Methods snippets confirm a human plasma-fibrin skin equivalent built with primary human fibroblasts and keratinocytes, then transplanted to athymic mice for the reported 4-week regeneration assessment. The reported endpoint is the xenograft/in vivo construct performance; no eligible human-only comparative cell-function contrast or recipient ageing marker was identified. Classify as adjacent animal-model evidence, not a marker-function study.",https://www.sciencedirect.com/science/article/pii/S0305417906002506
-PMID:17349197,title,await_full_text,Explicit human PRP and human periodontal cells; check full text for matched mineralization versus molecular readouts and whether any direction is calibrated to age.,https://pubmed.ncbi.nlm.nih.gov/17349197/
+PMID:17349197,abstract,adjacent,"Official PubMed English abstract reports human whole-blood PRP tested at 5% with mineral medium in human gingival fibroblasts, periodontal-ligament cells and alveolar osteoblasts for 30 days, with mineralization readouts. It has no ageing context or recipient ageing marker; retain as adjacent function evidence only.",https://pubmed.ncbi.nlm.nih.gov/17349197/
 PMID:17907931,title,exclude,Title identifies surgery and autologous cell transplantation for radiation burn.,https://pubmed.ncbi.nlm.nih.gov/17907931/
 PMID:18246250,full_text,adjacent,"Original Saudi Medical Journal pp. 306–307: marrow and autologous peripheral serum from three donors, compared with FBS. Antigen profiles and MTT metabolic viability are measured at different assay stages and do not establish a paired ageing-marker contrast.",https://smj.org.sa/content/smj/29/2/303.full.pdf#page=4
 PMID:18627424,title,exclude,Title identifies chitosan and mesenchymal signalling in gland development.,https://pubmed.ncbi.nlm.nih.gov/18627424/
@@ -19519,7 +19519,7 @@ PMID:19902112,title,exclude,Title identifies transplanted blood mononuclear cell
 PMID:20476668,title,exclude,Title identifies degeneration and regeneration marker biology in muscular dystrophy.,https://pubmed.ncbi.nlm.nih.gov/20476668/
 PMID:20681555,title,exclude,Title identifies synthetic drug delivery particles with growth factors.,https://pubmed.ncbi.nlm.nih.gov/20681555/
 PMID:21092419,title,exclude,Title identifies a silk scaffold for corneal epithelial cultures.,https://pubmed.ncbi.nlm.nih.gov/21092419/
-PMID:21126909,title,await_full_text,MSC-based ex-vivo cartilage model; check if PRP or human plasma forms a compared exposure rather than a shared scaffold.,https://pubmed.ncbi.nlm.nih.gov/21126909/
+PMID:21126909,abstract,await_full_text,"Official PubMed abstract describes human MSCs in a porcine cartilage-defect model and lists serum among medium additives, but does not identify the serum species/source or establish that it is a human blood-derived intervention. Keep awaiting full text; no ageing-marker context is described in the abstract.",https://pubmed.ncbi.nlm.nih.gov/21126909/
 PMID:21271037,title,exclude,Title identifies a bioresorbable material and biocompatibility.,https://pubmed.ncbi.nlm.nih.gov/21271037/
 PMID:21454673,title,exclude,Title identifies sheddase specificity in interleukin signalling.,https://pubmed.ncbi.nlm.nih.gov/21454673/
 PMID:21551564,title,exclude,Title identifies rat nerve regeneration in silicone chamber model.,https://pubmed.ncbi.nlm.nih.gov/21551564/
@@ -19577,7 +19577,7 @@ PMID:2902481,title,await_full_text,Direct psoriasis serum and human fibroblast p
 PMID:2907326,title,exclude,Enzyme localization after nerve injury.,https://pubmed.ncbi.nlm.nih.gov/2907326/
 PMID:2983039,title,exclude,Defined FGF and rat PC12 cells.,https://pubmed.ncbi.nlm.nih.gov/2983039/
 PMID:32293354,title,exclude,Gastrointestinal peptides measured around cell transplantation.,https://pubmed.ncbi.nlm.nih.gov/32293354/
-PMID:32748436,title,await_full_text,"PRP growth-factor release from alopecia patients, check whether recipient cells and outcomes were also tested.",https://pubmed.ncbi.nlm.nih.gov/32748436/
+PMID:32748436,abstract,adjacent,"Official PubMed abstract measures TGF-beta1, PDGF-BB, EGF, VEGF and FGF2 secretion in patient-derived PRP aliquots, but reports no treated recipient-cell assay, functional outcome or age/senescence context. Retain as adjacent product-composition evidence; it cannot link product factors to function.",https://pubmed.ncbi.nlm.nih.gov/32748436/
 PMID:32825435,title,exclude,Genetic deletion and chemically induced liver injury.,https://pubmed.ncbi.nlm.nih.gov/32825435/
 PMID:32928296,title,exclude,Genetically modified cell therapy in experimental cirrhosis.,https://pubmed.ncbi.nlm.nih.gov/32928296/
 PMID:32950192,title,await_full_text,"Pulp fibroblast and complement activation, verify donor serum exposure and recipient readouts.",https://pubmed.ncbi.nlm.nih.gov/32950192/
