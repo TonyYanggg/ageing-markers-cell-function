@@ -2307,9 +2307,9 @@ PMID:20919912,title_only,exclude_proposed,Equine adipose MSC differentiation.,ht
 PMID:20929284,abstract,exclude_proposed,"Compared ECM, oxygen and recombinant FGF, with serum-free chondrogenic differentiation.",https://pubmed.ncbi.nlm.nih.gov/20929284/
 PMID:21035480,abstract,adjacent,Observational blood or marrow age comparison and circulating cytokines without serum or plasma exposure to recipient culture.,https://pubmed.ncbi.nlm.nih.gov/21035480/
 PMID:2104680,title_only,exclude_proposed,Repression of c-fos in senescent fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/2104680/
-PMID:21099353,title_only,exclude_proposed,Rb/PKC scaffold mechanism and oncogenic transformation.,https://pubmed.ncbi.nlm.nih.gov/21099353/
+PMID:21099353,abstract,adjacent,"The abstract studies AKAP12 knockout and PKC signalling in mouse embryonic fibroblasts, with senescence/polyploidy outcomes. The intervention is genetic/mechanistic and the recipient is murine; plasma-membrane wording does not indicate a blood-product exposure. Retain as adjacent senescence mechanism context.",https://pubmed.ncbi.nlm.nih.gov/21099353/
 PMID:21117904,title_only,exclude_proposed,Adiponectin intervention in mouse skin and dermal fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/21117904/
-PMID:21189290,title_only,exclude_proposed,Ras transformation of NIH3T3 cells.,https://pubmed.ncbi.nlm.nih.gov/21189290/
+PMID:21189290,abstract,adjacent,"The abstract compares compartment-restricted oncogenic Ras signalling in transformed cell models and human BJ fibroblasts. 'Plasma membrane' is a cellular compartment; Ras/Cdc42 manipulations, not human blood products, induce senescence/transformation outcomes. Retain as adjacent mechanism context.",https://pubmed.ncbi.nlm.nih.gov/21189290/
 PMID:21189408,title_only,exclude_proposed,Circulating natriuretic peptide association with cardiac fibrosis.,https://pubmed.ncbi.nlm.nih.gov/21189408/
 PMID:21196876,title_only,exclude_proposed,Resin composites and curing as cytotoxicity exposure.,https://pubmed.ncbi.nlm.nih.gov/21196876/
 PMID:2128596,title_only,exclude_proposed,"Fibroblasts from Alzheimer disease cases, classified by diagnosis.",https://pubmed.ncbi.nlm.nih.gov/2128596/
@@ -2319,7 +2319,7 @@ PMID:21346069,title_only,exclude_proposed,Prelamin A mutation and lipodystrophy 
 PMID:2137087,title_only,exclude_proposed,Adhesion on collagen substrates and cycloheximide.,https://pubmed.ncbi.nlm.nih.gov/2137087/
 PMID:21381083,title_only,exclude_proposed,Androgen exposure and stem-cell lineage allocation.,https://pubmed.ncbi.nlm.nih.gov/21381083/
 PMID:21396157,full_text,include,Five donor comparisons in serial culture; higher cumulative PD but earlier growth arrest by elapsed time. High SA-beta-gal occurred at very late passages. No independently supported same-time opposite marker response.,https://journals.sagepub.com/doi/10.3727/096368910X557218
-PMID:21445100,title_only,exclude_proposed,Essential caveolar protein and senescence mechanism.,https://pubmed.ncbi.nlm.nih.gov/21445100/
+PMID:21445100,abstract,adjacent,"The abstract studies PTRF/Cavin-1 overexpression or reduction in human fibroblasts and measures replicative lifespan/senescence. The plasma-membrane term refers to PTRF localization, not plasma treatment; the manipulation is genetic, not a human blood-derived culture product. Retain as adjacent marker/mechanism context.",https://pubmed.ncbi.nlm.nih.gov/21445100/
 PMID:21456046,title_only,exclude_proposed,p14Arf/HMGA2 regulation in senescent MSCs.,https://pubmed.ncbi.nlm.nih.gov/21456046/
 PMID:21482780,abstract,adjacent,Human age-stratified serum changes dermal fibroblast circadian period and phase. Circadian rhythm phenotype is outside the defined regenerative and expansion endpoints.,https://pubmed.ncbi.nlm.nih.gov/21482780/
 PMID:21496980,title_only,exclude_proposed,"Klotho, mineral metabolism and chronic kidney disease.",https://pubmed.ncbi.nlm.nih.gov/21496980/
@@ -2386,7 +2386,7 @@ PMID:23209773,abstract,adjacent,Human serum versus FCS during osteogenic differe
 PMID:23211822,title_only,exclude_proposed,Lens epithelial cell response after cataract surgery.,https://pubmed.ncbi.nlm.nih.gov/23211822/
 PMID:23225114,title_only,exclude_proposed,Sterilizer-induced cardiovascular toxicity.,https://pubmed.ncbi.nlm.nih.gov/23225114/
 PMID:23242924,title_only,exclude_proposed,Cement additive effect on cell attachment.,https://pubmed.ncbi.nlm.nih.gov/23242924/
-PMID:23248303,title_only,exclude_proposed,Oncogenic Ras and ASPP2 signalling.,https://pubmed.ncbi.nlm.nih.gov/23248303/
+PMID:23248303,abstract,adjacent,The abstract tests ASPP2/Ras signalling and oncogene-induced senescence in human fibroblasts and keratinocytes. Plasma membrane refers to a cellular signalling location; no blood-derived product is applied. Retain as adjacent mechanism context.,https://pubmed.ncbi.nlm.nih.gov/23248303/
 PMID:23261783,title_only,exclude_proposed,Genetic matrix metalloproteinase loss in infarcted mouse hearts.,https://pubmed.ncbi.nlm.nih.gov/23261783/
 PMID:232692,title_only,exclude_proposed,Infection outcome in murine recipients.,https://pubmed.ncbi.nlm.nih.gov/232692/
 PMID:23280476,title_only,exclude_proposed,Physiological response to phosphate.,https://pubmed.ncbi.nlm.nih.gov/23280476/
@@ -2784,7 +2784,7 @@ PMID:28484495,full_text,exclude_proposed,Confirmed low bovine serum and chronic 
 PMID:2848852,title_only,exclude_proposed,SV40-transformed human fibroblast cultures.,https://pubmed.ncbi.nlm.nih.gov/2848852/
 PMID:28512310,title_only,exclude_proposed,FGF23 and receptor signalling in cardiac hypertrophy.,https://pubmed.ncbi.nlm.nih.gov/28512310/
 PMID:28550448,title_only,exclude_proposed,Limbal epithelial stem cell culture.,https://pubmed.ncbi.nlm.nih.gov/28550448/
-PMID:28566325,title_only,exclude_proposed,mTORC1 signalling in senescent cells.,https://pubmed.ncbi.nlm.nih.gov/28566325/
+PMID:28566325,abstract,adjacent,"The abstract studies stress-, replicative- and oncogene-induced senescence in human fibroblasts, including mTORC1 responses to serum/amino-acid starvation and genetic/chemical pathway correction. Serum starvation is a deprivation condition, not a human blood-product intervention; retain as adjacent senescence mechanism context.",https://pubmed.ncbi.nlm.nih.gov/28566325/
 PMID:28570530,abstract,adjacent,"The abstract describes mechanically generated plasma-membrane vesicles from bone-marrow MSCs and their potential cytoplasm-transfer use in mice. Here plasma membrane means the cellular membrane, not blood plasma; this is not an eligible human blood-derived culture intervention. Retain as adjacent mechanism context.",https://pubmed.ncbi.nlm.nih.gov/28570530/
 PMID:28575940,title_only,exclude_proposed,Silver nanoparticle surface treatment of zirconia.,https://pubmed.ncbi.nlm.nih.gov/28575940/
 PMID:28580279,title_only,exclude_proposed,"Brown adipose vaspin, cold exposure and diet.",https://pubmed.ncbi.nlm.nih.gov/28580279/
