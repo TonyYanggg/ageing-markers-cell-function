@@ -1,4 +1,4 @@
-pmid,pmcid,status,sha256,source
+﻿pmid,pmcid,status,sha256,source
 42814314,,publisher_abstract_only; Springer labels body subscription preview; one supplementary DOCX listed; direct static-file route blocked by current browser client; full_text_not_retrieved,,https://link.springer.com/article/10.1007/s13770-026-00841-1; https://static-content.springer.com/esm/art%3A10.1007%2Fs13770-026-00841-1/MediaObjects/13770_2026_841_MOESM1_ESM.docx
 40999615,,publisher_abstract_only,,https://pubmed.ncbi.nlm.nih.gov/40999615/
 40313215,,Official SAGE page confirms restricted access; article Full Text route and both supplementary DOCX links returned inaccessible responses in this retrieval session; only publisher/PubMed abstract reviewed,,https://journals.sagepub.com/doi/10.1089/rej.2024.0085; https://sage.cnpereading.com/doi/10.1089/rej.2024.0085; https://journals.sagepub.com/doi/full/10.1089/rej.2024.0085
@@ -1006,7 +1006,7 @@ pmid,pmcid,status,sha256,source
 18513158,,pubmed_abstract_scope_check_adjacent_no_full_text_needed_for_exclusion,,https://pubmed.ncbi.nlm.nih.gov/18513158/
 40748658,,published_full_text_sections_checked,,https://cdn.aging-us.com/article/206292/pdf.pdf
 38979258,,published_full_text_sections_checked,,https://cdn.aging-us.com/article/206292/pdf.pdf
-1722313,PMC53063,PMC_fulltext_fetch_blocked_serum_source_unresolved; 2026-12-04 recheck: PMC recaptcha; PNAS PDF route blank; ResearchGate DataDome; full text not retrieved,,https://pmc.ncbi.nlm.nih.gov/articles/PMC53063/; https://www.pnas.org/doi/pdf/10.1073/j.pnas.88.24.11012; https://www.researchgate.net/publication/21434097_Senescent_cells_fail_to_express_cdc2_cycA_and_cycB_in_response_to_mitogen_stimulation
+1722313,PMC53063,2026-12-05 recheck: official PMC/PubMed abstract verified; article-body retrieval still blocked by browser challenge and publisher PDF route; serum species/source unresolved; full text not retrieved,,https://pmc.ncbi.nlm.nih.gov/articles/PMC53063/; https://pubmed.ncbi.nlm.nih.gov/1722313/; https://www.pnas.org/doi/pdf/10.1073/j.pnas.88.24.11012
 37150499,,public_indexed_pdf_copy_checked_not_archived,,https://86e2e451-7e53-48ed-b702-ea3435a33e33.filesusr.com/ugd/46d7c6_5dca69f90d1d4be98672843150d2dbf7.pdf
 41529458,,2026-12-05 rechecked official PubMed and Elsevier open-access metadata (CC-BY); publisher article-body and PDF routes remain inaccessible in this retrieval session. Abstract only reviewed; primary ageing scope resolved as adjacent acute injury context. No full-text extraction.,,https://pubmed.ncbi.nlm.nih.gov/41529458/; https://doi.org/10.1016/j.bbrc.2026.153269; https://www.sciencedirect.com/science/article/pii/S0006291X2600032X
 42511624,PMC13410191,primary_publisher_full_text_checked,,https://www.mdpi.com/1422-0067/27/14/6281
@@ -1060,3 +1060,8 @@ DOI:10.1101/2020.06.15.152140,,peer_reviewed_version_full_text_checked; same stu
 34733331,PMC8560297,verified_full_text_reviewed_online_not_archived,,https://pmc.ncbi.nlm.nih.gov/articles/PMC8560297/
 21126909,,official PubMed abstract checked; direct ScienceDirect article route inaccessible in current retrieval session; full text not retrieved; serum species/source unresolved,,https://pubmed.ncbi.nlm.nih.gov/21126909/; https://www.sciencedirect.com/science/article/pii/S1389172310003634
 33377452,PMC7904527,verified_repository_html,,https://pmc.ncbi.nlm.nih.gov/articles/PMC7904527/
+6480691,PMC2113310,verified_full_text_online_not_archived; official PMC article text includes Methods and serum-starvation/stimulation details; no eligible human blood product,,https://pmc.ncbi.nlm.nih.gov/articles/PMC2113310/; https://pubmed.ncbi.nlm.nih.gov/6480691/
+6929501,PMC348525,official PMC abstract reviewed; article page lists PDF but methods were not retrievable in this session; abstract sufficient for adjacent routing; no ageing context,,https://pmc.ncbi.nlm.nih.gov/articles/PMC348525/; https://pubmed.ncbi.nlm.nih.gov/6929501/
+6930662,PMC349476,official PMC abstract reviewed; full Methods not retrieved; abstract identifies vascular smooth-muscle-cell recipient and no ageing context,,https://pmc.ncbi.nlm.nih.gov/articles/PMC349476/; https://pubmed.ncbi.nlm.nih.gov/6930662/
+6942414,PMC319498,official PMC abstract reviewed; article page lists PDF but full Methods not retrieved; serum species/source unresolved; remains awaiting full text,,https://pmc.ncbi.nlm.nih.gov/articles/PMC319498/; https://pubmed.ncbi.nlm.nih.gov/6942414/
+7165697,PMC1153875,official PMC abstract and publisher PDF landing checked; abstract explicitly identifies newborn-bovine serum; abstract sufficient to exclude animal product from primary synthesis,,https://pmc.ncbi.nlm.nih.gov/articles/PMC1153875/; https://portlandpress.com/biochemj/article/207/3/369/578023/
