@@ -2399,7 +2399,7 @@ PMID:23421129,title_only,exclude_proposed,Titanium surface coatings as culture i
 PMID:23519265,title_only,exclude_proposed,Aspirin and LDL in coronary endothelial cells.,https://pubmed.ncbi.nlm.nih.gov/23519265/
 PMID:2357575,title_only,exclude_proposed,Fibroblast conditioned medium applied to neurons.,https://pubmed.ncbi.nlm.nih.gov/2357575/
 PMID:23604329,abstract,adjacent,Fibroblast culture methods chapter discusses variable serum lots but does not report a primary blood-product comparison.,https://pubmed.ncbi.nlm.nih.gov/23604329/
-PMID:2365743,title_only,exclude_proposed,Individual growth factor effects on senescing fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/2365743/
+PMID:2365743,abstract,adjacent,"The abstract studies PDGF, EGF and IGF-I as individual mitogens in serum-free defined medium and measures cell-cycle kinetics in young versus senescing human diploid fibroblasts. It does not identify an administered human blood-derived product/fraction, and it reports no ageing marker; retain as adjacent growth-factor/function context.",https://pubmed.ncbi.nlm.nih.gov/2365743/
 PMID:23661800,title_only,exclude_proposed,Associations between an infection and Alzheimer disease.,https://pubmed.ncbi.nlm.nih.gov/23661800/
 PMID:23680022,title_only,exclude_proposed,SIRT7 subcellular localization.,https://pubmed.ncbi.nlm.nih.gov/23680022/
 PMID:23697344,title_only,exclude_proposed,Immune properties of stem cells from supernumerary teeth.,https://pubmed.ncbi.nlm.nih.gov/23697344/
@@ -2608,7 +2608,7 @@ PMID:30907916,title_only,exclude_proposed,Physical gas plasma or plasma-based fa
 PMID:30933194,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: atmospheric plasma).,https://pubmed.ncbi.nlm.nih.gov/30933194/
 PMID:30943867,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: plasma polymeriz).,https://pubmed.ncbi.nlm.nih.gov/30943867/
 PMID:31071258,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: Argon Plasma).,https://pubmed.ncbi.nlm.nih.gov/31071258/
-PMID:31088117,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: atmospheric plasma).,https://pubmed.ncbi.nlm.nih.gov/31088117/
+PMID:31088117,abstract,adjacent,"The intervention is injected liquid-type non-thermal atmospheric plasma energy, applied to human vocal-fold MSC-like cells and a rabbit scar model. Migration, matrix and tissue vibration outcomes are reported, but no blood-derived product is administered; retain as adjacent repair context.",https://pmc.ncbi.nlm.nih.gov/articles/PMC6643199/
 PMID:31107938,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: Atmospheric Pressure Plasma).,https://pubmed.ncbi.nlm.nih.gov/31107938/
 PMID:31133240,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: Argon plasma).,https://pubmed.ncbi.nlm.nih.gov/31133240/
 PMID:31171740,title_only,exclude_proposed,Physical gas plasma or plasma-based fabrication is the intervention (title cue: Plasma treated).,https://pubmed.ncbi.nlm.nih.gov/31171740/
@@ -2729,7 +2729,7 @@ PMID:26952446,title_only,exclude_proposed,Radiofrequency plasma treatment of pol
 PMID:2708450,title_only,exclude_proposed,Retinoic acid as intervention under differing age and exposure histories.,https://pubmed.ncbi.nlm.nih.gov/2708450/
 PMID:27208408,title_only,exclude_proposed,Placental and systemic Klotho in preeclampsia.,https://pubmed.ncbi.nlm.nih.gov/27208408/
 PMID:27230841,title_only,exclude_proposed,Parathyroid regulation of the Klotho-FGF23 axis.,https://pubmed.ncbi.nlm.nih.gov/27230841/
-PMID:27272082,title_only,exclude_proposed,Cosmetic serum formulations without an administered blood product.,https://pubmed.ncbi.nlm.nih.gov/27272082/
+PMID:27272082,abstract,adjacent,The compared treatments are topical cosmetic formulations (recombinant EGF plus hyaluronic acid versus fibroblast-conditioned growth medium/moisturizer) in a skin-appearance trial. No human blood-derived culture intervention is tested; adjacent cosmetic evidence only.,https://pubmed.ncbi.nlm.nih.gov/27272082/
 PMID:27294413,title_only,exclude_proposed,Genetics meeting abstract collection.,https://pubmed.ncbi.nlm.nih.gov/27294413/
 PMID:27304681,title_only,exclude_proposed,Autophagy suppression in glioblastoma.,https://pubmed.ncbi.nlm.nih.gov/27304681/
 PMID:2732195,title_only,exclude_proposed,Fibroblast-secreted growth activity.,https://pubmed.ncbi.nlm.nih.gov/2732195/
@@ -9817,10 +9817,10 @@ DOI:10.21203/rs.2.16711/v3,title_only,exclude_proposed,Archived title: Pharmacol
 PMID:29885925,title_only,exclude_proposed,Circulating calcitriol in an older-adult clinical cohort.,https://pubmed.ncbi.nlm.nih.gov/29885925/
 PMID:31222818,title_only,exclude_proposed,Plasma refers to the mass spectrometry method.,https://pubmed.ncbi.nlm.nih.gov/31222818/
 PMID:31240334,abstract,exclude_proposed,Clinical comparison in midface aesthetics; no culture endpoint.,https://pubmed.ncbi.nlm.nih.gov/31240334/
-PMID:31407802,title_only,exclude_proposed,"Cosmetic botanical serum, outside tested product scope.",https://pubmed.ncbi.nlm.nih.gov/31407802/
+PMID:31407802,abstract,adjacent,"The “serum” is a topical botanical cosmetic containing Grammatophyllum speciosum extract, studied in fibroblast assays and a small human application trial. It is not blood serum or a blood-derived culture supplement; adjacent skin-ageing context.",https://pubmed.ncbi.nlm.nih.gov/31407802/
 PMID:31900804,abstract,exclude_proposed,Cosmetic serum containing defined small molecules; no blood preparation.,https://pubmed.ncbi.nlm.nih.gov/31900804/
 PMID:32494181,abstract,exclude_proposed,Cosmetic serum with bakuchiol and vanilla extract.,https://pubmed.ncbi.nlm.nih.gov/32494181/
-PMID:33946734,title_only,exclude_proposed,Cosmetic topical ascorbic acid derivative.,https://pubmed.ncbi.nlm.nih.gov/33946734/
+PMID:33946734,abstract,adjacent,The cosmetic serum contains topical vitamin C derivative and lactic acid; reported collagen and UVB DNA-damage-marker outcomes in skin models do not involve a human blood-derived culture product. Retain as adjacent cosmetic context.,https://pubmed.ncbi.nlm.nih.gov/33946734/
 PMID:36374431,abstract,exclude_proposed,"Cosmetic skin-care formulation, with no human blood-derived preparation established by the abstract.",https://pubmed.ncbi.nlm.nih.gov/36374431/
 PMID:37524227,abstract,exclude_proposed,MSC transplantation in aged mice; serum proteomics is a readout.,https://pubmed.ncbi.nlm.nih.gov/37524227/
 PMID:3758198,abstract,adjacent,Statin protein staining decreased before the onset of DNA synthesis after serum refeeding of quiescent cells. The original abstract describes a reversible cell-cycle transition and does not identify the species of the serum.,https://pubmed.ncbi.nlm.nih.gov/3758198/
