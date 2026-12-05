@@ -1,11 +1,11 @@
 {
   "status": "pilot_only_not_final_search",
-  "study_register_rows": 215,
+  "study_register_rows": 217,
   "contrast_rows": 243,
   "measurement_rows": 593,
   "link_assessment_rows": 261,
   "study_screen_status_counts": {
-    "adjacent": 46,
+    "adjacent": 48,
     "exclude_primary_scope": 53,
     "pilot_include": 112,
     "review_overlap": 3,
@@ -231,7 +231,7 @@
     "no validated ageing marker": 1,
     "none": 1,
     "none measured": 1,
-    "none reported": 5,
+    "none reported": 7,
     "none reported as recipient ageing markers": 1,
     "none reported for ageing": 2,
     "none reported in abstract": 1,
@@ -459,6 +459,7 @@
     "elapsed_time_to_expansion_arrest": 1,
     "endothelial tube formation": 1,
     "endothelial_network_formation": 1,
+    "engineered-skin construct and oxygen-sensing context": 1,
     "epithelial advance and histological re-epithelialization": 1,
     "erythroid differentiation": 1,
     "expansion": 3,
@@ -599,6 +600,7 @@
     "viability": 4,
     "viability fraction": 1,
     "viable_fraction": 1,
+    "wound granulation tissue formation": 1,
     "wound repair": 1,
     "wound_closure": 1
   },
