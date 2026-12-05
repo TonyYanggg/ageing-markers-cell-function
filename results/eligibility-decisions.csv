@@ -19513,7 +19513,7 @@ PMID:19234759,title,exclude,Title identifies review or characterization of biopt
 PMID:19347841,title,exclude,Title identifies fibre diameter and surface area contrasts.,https://pubmed.ncbi.nlm.nih.gov/19347841/
 PMID:19460044,title,exclude,"Title identifies placental tissue extract, not acellular cord blood.",https://pubmed.ncbi.nlm.nih.gov/19460044/
 PMID:19602122,title,exclude,Title identifies defined bFGF and dexamethasone in periodontal cells.,https://pubmed.ncbi.nlm.nih.gov/19602122/
-PMID:19646749,abstract,await_full_text,Original publisher Methods identify porcine disc explants as the ex-vivo recipients. Check any separate human MSC culture arm and blood-product source before final disposition.,https://www.sciencedirect.com/science/article/pii/S0142961209007169
+PMID:19646749,abstract,exclude_proposed,"Official PubMed abstract identifies porcine eGFP-transgenic MSCs, porcine ex-vivo disc degeneration and a porcine in-vivo model. This is nonhuman recipient evidence and is outside the primary human-cell map; retain only as adjacent background. No human-cell marker-function evidence is extracted.",https://pubmed.ncbi.nlm.nih.gov/19646749/
 PMID:1986233,title,exclude,Title identifies regenerating liver and rodent cell responses to defined insulin or serum.,https://pubmed.ncbi.nlm.nih.gov/1986233/
 PMID:19902112,title,exclude,Title identifies transplanted blood mononuclear cells as the intervention.,https://pubmed.ncbi.nlm.nih.gov/19902112/
 PMID:20476668,title,exclude,Title identifies degeneration and regeneration marker biology in muscular dystrophy.,https://pubmed.ncbi.nlm.nih.gov/20476668/
@@ -19523,7 +19523,7 @@ PMID:21126909,abstract,await_full_text,"Official PubMed abstract describes human
 PMID:21271037,title,exclude,Title identifies a bioresorbable material and biocompatibility.,https://pubmed.ncbi.nlm.nih.gov/21271037/
 PMID:21454673,title,exclude,Title identifies sheddase specificity in interleukin signalling.,https://pubmed.ncbi.nlm.nih.gov/21454673/
 PMID:21551564,title,exclude,Title identifies rat nerve regeneration in silicone chamber model.,https://pubmed.ncbi.nlm.nih.gov/21551564/
-PMID:21736710,title,await_full_text,Clinical case series of autologous adipose cell therapy; check whether donor platelets are co-administered and whether their effects can be isolated.,https://pubmed.ncbi.nlm.nih.gov/21736710/
+PMID:21736710,abstract,adjacent,"Official PubMed abstract describes a four-patient clinical case series of autologous adipose-derived stem-cell injections combined with PRP and other agents. It reports patient-level clinical/MRI outcomes, not an eligible primary in-vitro/ex-vivo human-cell experiment or marker-function relationship. Keep as adjacent clinical context only.",https://pubmed.ncbi.nlm.nih.gov/21736710/
 PMID:21771201,title,exclude,Title identifies serum and CSF case-control measurements.,https://pubmed.ncbi.nlm.nih.gov/21771201/
 PMID:21931618,title,exclude,Title identifies the Hedgehog receptor in cholesterol transport.,https://pubmed.ncbi.nlm.nih.gov/21931618/
 PMID:21959768,title,exclude,Title identifies circulating bFGF in an acute mouse model.,https://pubmed.ncbi.nlm.nih.gov/21959768/
