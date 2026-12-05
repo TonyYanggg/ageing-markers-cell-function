@@ -8,10 +8,10 @@ flowchart TD
     B --> S1["Identifier alias: 55"]
     B --> S2["Record assessed abstract: 8,116"]
     B --> S3["Record assessed full text: 968"]
-    B --> S4["Record assessed review metadata: 605"]
+    B --> S4["Record assessed review metadata: 606"]
     B --> S5["Record assessed species metadata: 266"]
     B --> S6["Record assessed title: 423"]
-    B --> S7["Record assessed title only: 9,210"]
+    B --> S7["Record assessed title only: 9,209"]
     B --> S8["Study family canonical: 2"]
     B --> S9["Study family linked: 3"]
 ```
