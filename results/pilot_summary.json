@@ -1,9 +1,9 @@
 {
   "status": "pilot_only_not_final_search",
   "study_register_rows": 222,
-  "contrast_rows": 247,
-  "measurement_rows": 602,
-  "link_assessment_rows": 263,
+  "contrast_rows": 248,
+  "measurement_rows": 605,
+  "link_assessment_rows": 264,
   "study_screen_status_counts": {
     "adjacent": 51,
     "exclude_primary_scope": 53,
@@ -12,24 +12,24 @@
     "seed_candidate": 1
   },
   "measurement_role_counts": {
-    "function": 336,
-    "product_feature": 65,
+    "function": 338,
+    "product_feature": 66,
     "recipient_state": 193,
     "safety_context": 8
   },
   "function_strength_counts": {
-    "direct_cellular_performance": 206,
+    "direct_cellular_performance": 207,
     "not_assessed": 8,
-    "proximal_proxy": 110,
+    "proximal_proxy": 111,
     "tissue_system_output": 12
   },
   "link_level_counts": {
     "L0_unlinked": 153,
-    "L1_matched_group_response": 107,
+    "L1_matched_group_response": 108,
     "L2_biological_unit_association": 3
   },
   "link_relation_counts": {
-    "co_response_only": 64,
+    "co_response_only": 65,
     "discordant_group_response": 5,
     "supported_concordance": 3,
     "unresolved": 191
@@ -113,6 +113,7 @@
     "PAI1": 1,
     "PDGF product composition": 1,
     "PDGFR_beta": 1,
+    "PDGF_AB": 1,
     "PDGF_BB": 2,
     "PGHS2": 1,
     "PKM2_dimer": 1,
@@ -368,6 +369,7 @@
     "PBMC and lymphocyte suppression": 1,
     "PBMC_proliferation": 1,
     "S_phase": 1,
+    "THP1_chemotaxis": 1,
     "T_cell_inhibition": 1,
     "T_cell_suppression": 1,
     "Transwell": 1,
@@ -377,6 +379,7 @@
     "WST1_after_oxidative_challenge": 1,
     "WST_1_metabolic_activity": 1,
     "XTT": 1,
+    "XTT_viability_proxy": 1,
     "adhesion": 2,
     "adipogenic assay": 1,
     "adipogenic differentiation": 1,
@@ -526,7 +529,6 @@
     "metabolic viability after acute H2O2 injury": 1,
     "metabolic_activity": 1,
     "metabolic_flux": 1,
-    "metabolic_viability": 1,
     "metabolic_viability_proxy": 1,
     "metabolism": 1,
     "microbiome_composition": 1,
