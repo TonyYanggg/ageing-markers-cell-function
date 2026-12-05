@@ -1,31 +1,31 @@
 {
   "status": "pilot_only_not_final_search",
-  "study_register_rows": 204,
-  "contrast_rows": 242,
-  "measurement_rows": 586,
-  "link_assessment_rows": 260,
+  "study_register_rows": 205,
+  "contrast_rows": 243,
+  "measurement_rows": 593,
+  "link_assessment_rows": 261,
   "study_screen_status_counts": {
     "adjacent": 36,
     "eligibility_unclear": 1,
     "exclude_primary_scope": 53,
-    "pilot_include": 110,
+    "pilot_include": 111,
     "review_overlap": 3,
     "seed_candidate": 1
   },
   "measurement_role_counts": {
-    "function": 327,
+    "function": 328,
     "product_feature": 65,
-    "recipient_state": 189,
-    "safety_context": 5
+    "recipient_state": 192,
+    "safety_context": 8
   },
   "function_strength_counts": {
     "direct_cellular_performance": 201,
     "not_assessed": 7,
-    "proximal_proxy": 107,
+    "proximal_proxy": 108,
     "tissue_system_output": 12
   },
   "link_level_counts": {
-    "L0_unlinked": 150,
+    "L0_unlinked": 151,
     "L1_matched_group_response": 107,
     "L2_biological_unit_association": 3
   },
@@ -33,7 +33,7 @@
     "co_response_only": 64,
     "discordant_group_response": 5,
     "supported_concordance": 3,
-    "unresolved": 188
+    "unresolved": 189
   },
   "independent_association_or_prediction_rows": 3,
   "marker_domain_mentions": {
@@ -301,6 +301,7 @@
     "soluble_collagen": 1,
     "soluble_elastin": 1,
     "stemness transcripts": 1,
+    "stemness transcripts (not ageing markers)": 1,
     "stress_response": 1,
     "telomerase activity": 2,
     "telomerase protein": 1,
@@ -333,6 +334,7 @@
     "EV particle yield": 1,
     "EdU": 2,
     "EdU incorporation": 1,
+    "EdU proliferation proxy": 1,
     "EdU_DNA_synthesis": 1,
     "EdU_proliferation": 1,
     "HSPC_CFU": 1,
@@ -370,6 +372,7 @@
     "antioxidant_measures": 1,
     "apoptosis": 2,
     "apoptosis context": 1,
+    "apoptosis/survival": 1,
     "assisted_reproduction_outcomes": 1,
     "basal and spare oxygen consumption": 1,
     "cell ATP content": 1,
