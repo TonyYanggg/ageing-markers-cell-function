@@ -948,3 +948,8 @@ Wu 等（PMID [26833905](https://pubmed.ncbi.nlm.nih.gov/26833905/)）的官方�
 ### ITER-359：核实三条高优先级摘要排除提议（2026-12-05）
 
 核对三条官方 PubMed 摘要后，保留其“建议排除”状态，并将具体依据写入题录记录：PMID [12134086](https://pubmed.ncbi.nlm.nih.gov/12134086/) 是小鼠胚胎成纤维细胞中的 caveolin-1 过表达及氧化应激实验，没有人源血液制品；PMID [15612333](https://pubmed.ncbi.nlm.nih.gov/15612333/) 使用年轻/老年大鼠髌腱 explant、马血小板贫乏血清和重组人 PDGF-AB；PMID [16087305](https://pubmed.ncbi.nlm.nih.gov/16087305/) 研究 WFS1 缺陷小鼠和患者成纤维细胞，但没有人源血液制品培养干预。三者虽因宽泛关键词匹配进入候选集，均不满足主要证据图的人细胞与人血源产品条件。决定仍待人工签核；未增加研究或 marker–function 提取，全文队列和证据表计数不变。
+
+
+### ITER-360：区分机制研究与综述来源（2026-12-05）
+
+PMID [17409418](https://pubmed.ncbi.nlm.nih.gov/17409418/) 研究博来霉素诱导衰老的人成纤维细胞与乳腺癌细胞在免疫缺陷小鼠中的共移植，并测试 MMP 抑制；血浆产物只出现在作者提出的机制中，并非实验暴露，因此保留为建议排除。PMID [18694815](https://pubmed.ncbi.nlm.nih.gov/18694815/) 的 PubMed 记录标为 Review，讨论 MSC 衰老、异种培养成分和人血小板裂解液，但没有原始细胞干预；将它从建议排除改为二级文献候选，供综述重叠和引文追踪，不纳入 primary evidence。此批未新增 marker–function 证据，相关决定仍待人工签核。

@@ -87,9 +87,9 @@
   "records_after_identifier_aliases": 19593,
   "mutually_exclusive_stage_counts": {
     "identifier_alias": 55,
-    "record_assessed_abstract": 8118,
+    "record_assessed_abstract": 8117,
     "record_assessed_full_text": 967,
-    "record_assessed_review_metadata": 604,
+    "record_assessed_review_metadata": 605,
     "record_assessed_species_metadata": 266,
     "record_assessed_title": 423,
     "record_assessed_title_only": 9210,
