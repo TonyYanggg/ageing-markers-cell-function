@@ -5129,7 +5129,7 @@ PMID:22995673,title_only,exclude_proposed,Provisional clinical/species batch: Cl
 PMID:34400199,title_only,exclude_proposed,Provisional clinical/species batch: Clinical design in title and participant-level endpoint (postoperative) in abstract; no target in vitro contrast described.,https://pubmed.ncbi.nlm.nih.gov/34400199/
 PMID:35441200,title_only,exclude_proposed,Provisional clinical/species batch: Clinical design in title and participant-level endpoint (patient-reported outcome) in abstract; no target in vitro contrast described.,https://pubmed.ncbi.nlm.nih.gov/35441200/
 PMID:38285032,title_only,exclude_proposed,Provisional clinical/species batch: Clinical design in title and participant-level endpoint (patient satisfaction) in abstract; no target in vitro contrast described.,https://pubmed.ncbi.nlm.nih.gov/38285032/
-PMID:42919327,title_only,exclude_proposed,Provisional clinical/species batch: Clinical design in title and participant-level endpoint (adverse events) in abstract; no target in vitro contrast described.,https://pubmed.ncbi.nlm.nih.gov/42919327/
+PMID:42919327,abstract,adjacent,"The abstract reports a retrospective clinical comparison of intracavernous autologous PRP versus adipose stromal vascular fraction in 60 men, with erectile-function/hemodynamic outcomes. It is not a fibroblast/MSC culture intervention and has no ageing-marker assessment; adjacent clinical regeneration context only.",https://pubmed.ncbi.nlm.nih.gov/42919327/
 PMID:10405775,title_only,exclude_proposed,Provisional other-intervention screen: named manipulation in title/abstract (Inhibition of); only noncandidate context detected (serum deprivation).,https://pubmed.ncbi.nlm.nih.gov/10405775/
 PMID:10527715,title_only,exclude_proposed,Provisional other-intervention screen: named manipulation in title/abstract (inhibits); only noncandidate context detected (serum-free).,https://pubmed.ncbi.nlm.nih.gov/10527715/
 PMID:10656289,title_only,exclude_proposed,Provisional other-intervention screen: named manipulation in title/abstract (inhibition of); only noncandidate context detected (serum response factor).,https://pubmed.ncbi.nlm.nih.gov/10656289/
@@ -17899,12 +17899,12 @@ PMID:42825848,title_only,exclude_proposed,Fish cell-line characterization.,https
 PMID:42828924,title_only,exclude_proposed,Curcumin/EGCG nanoparticle hydrogel.,https://pubmed.ncbi.nlm.nih.gov/42828924/
 PMID:42830607,title_only,exclude_proposed,Medicinal chemistry review of nucleoside dimers.,https://pubmed.ncbi.nlm.nih.gov/42830607/
 PMID:42833257,title_only,exclude_proposed,Feline placental MSCs.,https://pubmed.ncbi.nlm.nih.gov/42833257/
-PMID:42838868,title_only,exclude_proposed,Perspective on clinical osteoarthritis treatments.,https://pubmed.ncbi.nlm.nih.gov/42838868/
+PMID:42838868,abstract,secondary_source_proposed,"The archived abstract explicitly identifies this as a perspective discussing MSCs, PRP and osteoarthritis evidence, not a primary culture experiment. Route to secondary-literature/overlap review; do not count as primary evidence.",https://pubmed.ncbi.nlm.nih.gov/42838868/
 PMID:42849643,title_only,exclude_proposed,Mouse osteoporosis and neutrophil trap mechanism.,https://pubmed.ncbi.nlm.nih.gov/42849643/
 PMID:42853804,title_only,exclude_proposed,Wildlife tissue cryopreservation.,https://pubmed.ncbi.nlm.nih.gov/42853804/
 PMID:42873690,title_only,exclude_proposed,Observational salivary-gland fibroblast subsets.,https://pubmed.ncbi.nlm.nih.gov/42873690/
 PMID:42874908,title_only,exclude_proposed,Metformin with microbiota-derived metabolites.,https://pubmed.ncbi.nlm.nih.gov/42874908/
-PMID:42877182,title_only,exclude_proposed,Clinical serum markers in pressure ulcers.,https://pubmed.ncbi.nlm.nih.gov/42877182/
+PMID:42877182,abstract,adjacent,This is an observational study measuring serum gamma-Klotho and FGF2 in adults with or without pressure ulcers and relating serum levels to wound characteristics. It does not apply a blood-derived product to eligible recipient cells; adjacent clinical biomarker context only.,https://pubmed.ncbi.nlm.nih.gov/42877182/
 PMID:42878785,title_only,exclude_proposed,Culture-derived MSC vesicles in nephropathy.,https://pubmed.ncbi.nlm.nih.gov/42878785/
 PMID:42885461,title_only,exclude_proposed,miR-551a perturbation in BMSCs.,https://pubmed.ncbi.nlm.nih.gov/42885461/
 PMID:42886839,title_only,exclude_proposed,VPS13C perturbation in adipogenesis.,https://pubmed.ncbi.nlm.nih.gov/42886839/
@@ -17917,7 +17917,7 @@ PMID:42926909,title_only,exclude_proposed,Engineered exosome-delivered teriparat
 PMID:42929403,title_only,exclude_proposed,Circular RNA mechanism in thyroid carcinoma.,https://pubmed.ncbi.nlm.nih.gov/42929403/
 PMID:42934428,title_only,exclude_proposed,Perilipin perturbation in primary fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/42934428/
 PMID:42935517,title_only,exclude_proposed,Pine bark dietary trial assessing bone markers.,https://pubmed.ncbi.nlm.nih.gov/42935517/
-PMID:42948362,title_only,exclude_proposed,Clinical PRP route comparison in venous ulcers.,https://pubmed.ncbi.nlm.nih.gov/42948362/
+PMID:42948362,abstract,adjacent,"The abstract describes a clinical randomized comparison of topical PRP, injected PRP and saline for chronic venous ulcers, with wound-healing outcomes. It is not an in vitro culture study in eligible human fibroblasts/MSC recipients; adjacent clinical repair context only.",https://pubmed.ncbi.nlm.nih.gov/42948362/
 PMID:42951265,title_only,exclude_proposed,Molecular and experimental radiation injury study without a human blood exposure described.,https://pubmed.ncbi.nlm.nih.gov/42951265/
 PMID:42958760,title_only,exclude_proposed,Herbal intervention in rat lumbar fusion.,https://pubmed.ncbi.nlm.nih.gov/42958760/
 PMID:42969209,title_only,exclude_proposed,Engineered MSCs in experimental endotoxemia.,https://pubmed.ncbi.nlm.nih.gov/42969209/
@@ -17938,7 +17938,7 @@ PMID:43045125,title_only,exclude_proposed,Oridonin on mesangial cells.,https://p
 PMID:43045867,title_only,exclude_proposed,Physical plasma-engineered membrane with zinc and phenytoin.,https://pubmed.ncbi.nlm.nih.gov/43045867/
 PMID:43047258,title_only,exclude_proposed,Postburn miRNA mechanism without an assigned blood exposure stated.,https://pubmed.ncbi.nlm.nih.gov/43047258/
 PMID:43047757,title_only,exclude_proposed,Modelling pulsed electric-field effects.,https://pubmed.ncbi.nlm.nih.gov/43047757/
-PMID:43049586,title_only,exclude_proposed,"Recipient chondrocytes, with herb-containing serum.",https://pubmed.ncbi.nlm.nih.gov/43049586/
+PMID:43049586,abstract,adjacent,"The abstract uses Wistar-rat decoction-containing serum in a scratched articular-chondrocyte/bone-marrow-cell co-culture. The serum is rat-derived, the recipient system is not an eligible human fibroblast/MSC ageing model, and no ageing marker is assessed; adjacent animal pharmacology context only.",https://pubmed.ncbi.nlm.nih.gov/43049586/
 PMID:42794367,abstract,adjacent,"Human albumin is used as a hydrogel material. Skin-cell viability is a cytocompatibility outcome, with no paired signed ageing marker.",https://pubmed.ncbi.nlm.nih.gov/42794367/
 PMID:42804095,abstract,exclude,Human AB serum is shared expansion background; neural induction changes other factors and no direct blood supplement comparison is described.,https://pubmed.ncbi.nlm.nih.gov/42804095/
 PMID:42810629,abstract,exclude,The experimental intervention is secreted vesicles from conditioned MSCs in a progeria model. The vesicles are not reported as a blood-derived intervention.,https://pubmed.ncbi.nlm.nih.gov/42810629/
