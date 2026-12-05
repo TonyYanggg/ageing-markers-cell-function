@@ -1969,7 +1969,7 @@ PMID:18770169,title_only,exclude_proposed,Viral tissue microscopy in budgerigars
 PMID:18852190,title_only,exclude_proposed,Hemodialysis-associated calcification and clinical survival.,https://pubmed.ncbi.nlm.nih.gov/18852190/
 PMID:18984852,title_only,exclude_proposed,Transgenic mouse study of FGF23 and klotho.,https://pubmed.ncbi.nlm.nih.gov/18984852/
 PMID:18997296,title_only,exclude_proposed,Blueberry effects on ceramide signaling in COS-7 cells.,https://pubmed.ncbi.nlm.nih.gov/18997296/
-PMID:19034420,title_only,exclude_proposed,Telomeres and DNA damage in offspring of women with diabetes.,https://pubmed.ncbi.nlm.nih.gov/19034420/
+PMID:19034420,abstract,adjacent,"The abstract compares young-adult offspring with versus without maternal pre-gestational diabetes and measures PBMC/fibroblast telomere, DNA-damage and senescence outcomes plus plasma markers. This is observational developmental biomarker context, not a human blood-derived culture intervention; retain as adjacent context.",https://pubmed.ncbi.nlm.nih.gov/19034420/
 PMID:19057972,title_only,exclude_proposed,Mitogen limitation of a neural stem cell line.,https://pubmed.ncbi.nlm.nih.gov/19057972/
 PMID:1909121,title_only,exclude_proposed,Antisense Rb and p53 in fibroblast lifespan.,https://pubmed.ncbi.nlm.nih.gov/1909121/
 PMID:19122829,title_only,exclude_proposed,Histone deacetylase inhibitor in corneal stromal cells.,https://pubmed.ncbi.nlm.nih.gov/19122829/
@@ -1980,7 +1980,7 @@ PMID:19225558,title_only,exclude_proposed,Klotho knockout mouse and vitamin D hy
 PMID:19245808,title_only,exclude_proposed,Src-family kinases and growth-factor-dependent chromatin.,https://pubmed.ncbi.nlm.nih.gov/19245808/
 PMID:19291538,title_only,exclude_proposed,Diphenylhydantoin treatment of palate fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/19291538/
 PMID:19419316,title_only,exclude_proposed,Anti-FGF23 antibodies in hypophosphatemic rickets.,https://pubmed.ncbi.nlm.nih.gov/19419316/
-PMID:19427966,title_only,exclude_proposed,Peripheral stromal-cell-like counts in bone sarcoma.,https://pubmed.ncbi.nlm.nih.gov/19427966/
+PMID:19427966,abstract,adjacent,"The abstract counts MSC-like cells isolated from peripheral blood and measures cytokines in patient/control plasma. Plasma is sampled as an observational matrix, not applied as a culture intervention, and there is no eligible recipient-cell treatment contrast; retain as adjacent blood-marker context.",https://pubmed.ncbi.nlm.nih.gov/19427966/
 PMID:19462933,title_only,exclude_proposed,Serum bFGF levels across healthy donor ages.,https://pubmed.ncbi.nlm.nih.gov/19462933/
 PMID:19508600,title_only,exclude_proposed,Serum testosterone bioassay in men.,https://pubmed.ncbi.nlm.nih.gov/19508600/
 PMID:1963873,title_only,exclude_proposed,Parathyroid hormone stimulation of age-stratified fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/1963873/
@@ -2743,7 +2743,7 @@ PMID:27446538,title_only,exclude_proposed,RAP1 in cellular ageing and oxidative 
 PMID:2745563,title_only,exclude_proposed,Cell enlargement as a senescence mechanism.,https://pubmed.ncbi.nlm.nih.gov/2745563/
 PMID:27469564,title_only,exclude_proposed,Light exposure applied to gingival fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/27469564/
 PMID:27470139,title_only,exclude_proposed,Hepatic FGF21 and liver fat in mice.,https://pubmed.ncbi.nlm.nih.gov/27470139/
-PMID:27500307,title_only,exclude_proposed,Hypoxia preconditioning of MSCs in a diabetic mouse model.,https://pubmed.ncbi.nlm.nih.gov/27500307/
+PMID:27500307,abstract,adjacent,"The abstract tests chemically induced hypoxic preconditioning of young and aged mouse bone-marrow MSCs in diabetic mice and reports growth-factor expression and regeneration outcomes. This is an animal-cell/animal-recipient model with a chemical intervention, not a human blood-derived culture product; retain as adjacent mechanism context.",https://pubmed.ncbi.nlm.nih.gov/27500307/
 PMID:27515675,title_only,exclude_proposed,Cross-sectional osteocalcin and cognition.,https://pubmed.ncbi.nlm.nih.gov/27515675/
 PMID:27530249,title_only,exclude_proposed,Ionizing radiation exposure to adipose cells.,https://pubmed.ncbi.nlm.nih.gov/27530249/
 PMID:27547293,title_only,exclude_proposed,Bilirubin and age-associated metabolic outcomes.,https://pubmed.ncbi.nlm.nih.gov/27547293/
@@ -2755,7 +2755,7 @@ PMID:27642492,title_only,exclude_proposed,Lung fibroblasts from young and old mi
 PMID:27656360,full_text,adjacent,Rotator-cuff surgical technique uses human PRP/PPP and marrow cells. No controlled exposure contrast with relevant in vitro human outcomes was found.,https://pmc.ncbi.nlm.nih.gov/articles/PMC5020599/
 PMID:27757122,title_only,exclude_proposed,Intracellular ATP restriction and stress responses.,https://pubmed.ncbi.nlm.nih.gov/27757122/
 PMID:27863375,title_only,exclude_proposed,Oxidative challenge in naked mole-rat fibroblasts.,https://pubmed.ncbi.nlm.nih.gov/27863375/
-PMID:27887984,title_only,exclude_proposed,Nutritional intervention in mice.,https://pubmed.ncbi.nlm.nih.gov/27887984/
+PMID:27887984,abstract,adjacent,"The abstract tests HMB supplementation in young and aged mice, measuring muscle strength, muscle-resident MSC growth-factor expression and other outcomes. HMB is a nutritional intervention and the model is animal-only, not a human blood-derived culture intervention; retain as adjacent biomarker/function context.",https://pubmed.ncbi.nlm.nih.gov/27887984/
 PMID:27902456,title_only,exclude_proposed,Dietary restriction and neuroprotection in ApoE-deficient mice.,https://pubmed.ncbi.nlm.nih.gov/27902456/
 PMID:28000180,title_only,exclude_proposed,Clinical testosterone treatment and circulating outcomes.,https://pubmed.ncbi.nlm.nih.gov/28000180/
 PMID:28060333,full_text,adjacent,Representative results characterize autologous serum-expanded MSCs and subsequent fibrin constructs. Comparator for faster FBS senescence appears in discussion without a matched primary assay.,https://pmc.ncbi.nlm.nih.gov/articles/PMC5226380/
@@ -2785,7 +2785,7 @@ PMID:2848852,title_only,exclude_proposed,SV40-transformed human fibroblast cultu
 PMID:28512310,title_only,exclude_proposed,FGF23 and receptor signalling in cardiac hypertrophy.,https://pubmed.ncbi.nlm.nih.gov/28512310/
 PMID:28550448,title_only,exclude_proposed,Limbal epithelial stem cell culture.,https://pubmed.ncbi.nlm.nih.gov/28550448/
 PMID:28566325,title_only,exclude_proposed,mTORC1 signalling in senescent cells.,https://pubmed.ncbi.nlm.nih.gov/28566325/
-PMID:28570530,title_only,exclude_proposed,Plasma membrane vesicles generated from MSCs.,https://pubmed.ncbi.nlm.nih.gov/28570530/
+PMID:28570530,abstract,adjacent,"The abstract describes mechanically generated plasma-membrane vesicles from bone-marrow MSCs and their potential cytoplasm-transfer use in mice. Here plasma membrane means the cellular membrane, not blood plasma; this is not an eligible human blood-derived culture intervention. Retain as adjacent mechanism context.",https://pubmed.ncbi.nlm.nih.gov/28570530/
 PMID:28575940,title_only,exclude_proposed,Silver nanoparticle surface treatment of zirconia.,https://pubmed.ncbi.nlm.nih.gov/28575940/
 PMID:28580279,title_only,exclude_proposed,"Brown adipose vaspin, cold exposure and diet.",https://pubmed.ncbi.nlm.nih.gov/28580279/
 PMID:28585053,abstract,adjacent,"The abstract reports an observational age-group comparison of circulating bone markers and their association with bone mineral density; plasma is measured, not applied to target cells. Retain as biomarker-function context only, not intervention evidence.",https://pubmed.ncbi.nlm.nih.gov/28585053/
