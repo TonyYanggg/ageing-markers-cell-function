@@ -8,7 +8,7 @@
 37102955,PMC10137921,archived_verified_id,0c1010aeef176f78369cd73f9d80739104ca958b48774c3ca5945e51522eb68b,https://pubmed.ncbi.nlm.nih.gov/37102955/
 36982842,PMC10058190,archived_verified_id,4efbc0453ca612c11a188466d8ca5ffcb5cf9764cb76ea40b7c2cb68a4c9251b,https://pubmed.ncbi.nlm.nih.gov/36982842/
 34369871,PMC9068352,verified_repository_html,,https://pmc.ncbi.nlm.nih.gov/articles/PMC9068352/
-33657200,,PubMed primary abstract checked; RSC landing page reports article access but embedded content loader failed; direct HTML/PDF routes inaccessible in this retrieval session; full article not retrieved,,https://pubmed.ncbi.nlm.nih.gov/33657200/; https://pubs.rsc.org/en/content/articlelanding/2021/bm/d0bm01801e/unauth; https://pubs.rsc.org/en/content/articlehtml/2021/bm/d0bm01801e; https://pubs.rsc.org/en/content/articlepdf/2021/bm/d0bm01801e
+33657200,,Official PubMed/RSC abstract reviewed 2026-12-05; article body and PDF remained inaccessible. Restored to full-text queue under protocol v0.2 because cord-versus-adult plasma exosomes in human fibroblast function assays are in-scope candidates. No extraction.,,https://pubmed.ncbi.nlm.nih.gov/33657200/; https://pubs.rsc.org/en/content/articlelanding/2021/bm/d0bm01801e/unauth; https://pubs.rsc.org/en/content/articlehtml/2021/bm/d0bm01801e; https://pubs.rsc.org/en/content/articlepdf/2021/bm/d0bm01801e
 32767423,,primary_methods_or_results_checked,,https://www.academia.edu/101235696/Discarded_plasma_obtained_after_cord_blood_volume_reduction_as_an_alternative_for_fetal_calf_serum_in_mesenchymal_stromal_cells_cultures
 33184573,PMC7596151,verified_repository_html,,https://pmc.ncbi.nlm.nih.gov/articles/PMC7596151/
 31665826,PMC7948753,institutional_publisher_pdf_checked,,https://iris.cnr.it/retrieve/f42e794d-3ae7-4128-97dd-1dbc2d136540/prod_446225-doc_169368.pdf#page=3
@@ -1056,7 +1056,7 @@ DOI:10.1101/2020.06.15.152140,,peer_reviewed_version_full_text_checked; same stu
 32796668,,reviewed_online_not_archived,,https://www.mdpi.com/1996-1944/13/16/3546
 34300769,,reviewed_online_not_archived,,https://www.mdpi.com/1996-1944/14/14/3852
 ,PMC8876102,supplementary_full_text_reviewed_online_not_archived,,https://www.mdpi.com/2077-0375/12/2/154
-33657200,,Official RSC landing page and abstract checked 2026-12-05; publisher article-body/PDF route did not render in retrieval check. Abstract-level adjacent product/function study only; no full-text methods/results extraction claimed.,,https://pubs.rsc.org/en/content/articlelanding/2021/bm/d0bm01801e/unauth; https://pubmed.ncbi.nlm.nih.gov/33657200/
+33657200,,Official RSC landing page and abstract checked 2026-12-05; article-body/PDF route did not render. Restored to full-text queue under protocol v0.2 due cord-versus-adult plasma exosome comparison and human fibroblast function assay. No full-text extraction claimed.,,https://pubs.rsc.org/en/content/articlelanding/2021/bm/d0bm01801e/unauth; https://pubmed.ncbi.nlm.nih.gov/33657200/
 34733331,PMC8560297,verified_full_text_reviewed_online_not_archived,,https://pmc.ncbi.nlm.nih.gov/articles/PMC8560297/
 21126909,,official PubMed abstract checked; direct ScienceDirect article route inaccessible in current retrieval session; full text not retrieved; serum species/source unresolved,,https://pubmed.ncbi.nlm.nih.gov/21126909/; https://www.sciencedirect.com/science/article/pii/S1389172310003634
 33377452,PMC7904527,verified_repository_html,,https://pmc.ncbi.nlm.nih.gov/articles/PMC7904527/
