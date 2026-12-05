@@ -16002,7 +16002,7 @@ PMID:7790398,title_only,exclude_proposed,DNA damage is the stated manipulation.,
 PMID:8262134,title_only,exclude_proposed,TNF-alpha is the stated induction stimulus.,https://pubmed.ncbi.nlm.nih.gov/8262134/
 PMID:3731213,title_only,exclude_proposed,Glucocorticoid response is the stated manipulation.,https://pubmed.ncbi.nlm.nih.gov/3731213/
 PMID:37074675,title_only,exclude_proposed,Oral collagen peptide is the stated intervention.,https://pubmed.ncbi.nlm.nih.gov/37074675/
-PMID:40348745,title_only,exclude_proposed,Renal disease-associated macrophage-to-myofibroblast transition is the stated model.,https://pubmed.ncbi.nlm.nih.gov/40348745/
+PMID:40348745,abstract,adjacent,"The abstract studies senescence-associated renal fibrosis and macrophage-to-myofibroblast transition in mice, plus induced senescence in human renal tubular epithelial cells. It does not use target human fibroblast/MSC recipients with a human blood-derived culture intervention; retain as adjacent mechanism context.",https://pubmed.ncbi.nlm.nih.gov/40348745/
 PMID:36760880,title_only,exclude_proposed,Renal tubular-cell-derived Shh is the stated fibroblast signal.,https://pubmed.ncbi.nlm.nih.gov/36760880/
 PMID:3959599,title_only,exclude_proposed,Proteoglycans at adhesion sites in fibroblasts of different ages; no eligible blood intervention indicated.,https://pubmed.ncbi.nlm.nih.gov/3959599/
 PMID:35931601,full_text,exclude,"Published article Methods, pp. 1050–1051: uncoated plastic with fetal calf serum versus a defined surface with serum-free medium. Human platelet lysate is discussed as prior work; human blood cells are responders in a separate lymphocyte assay.",https://scispace.com/pdf/a-chemically-defined-biomimetic-surface-for-enhanced-3t5dg4z0.pdf
@@ -17012,7 +17012,7 @@ PMID:40556582,title_only,exclude_proposed,Title-only screen: no eligible human b
 PMID:40558726,title_only,exclude_proposed,Title-only screen: no eligible human blood-derived culture contrast indicated. Title: Gelatin/Cerium-Doped Bioactive Glass Composites for Enhancing Cellular Functions of Human Mesenchymal Stem Cells (hBMSCs).,https://pubmed.ncbi.nlm.nih.gov/40558726/
 PMID:40565048,title_only,exclude_proposed,Title-only screen: no eligible human blood-derived culture contrast indicated. Title: Improvement in Transient Agarose Spot (TAS) Cell Migration Assay: Microplate-Based Detection and Evaluation.,https://pubmed.ncbi.nlm.nih.gov/40565048/
 PMID:40565164,title_only,exclude_proposed,Title-only screen: no eligible human blood-derived culture contrast indicated. Title: X-Ray Exposure Induces Structural Changes in Human Breast Proteins.,https://pubmed.ncbi.nlm.nih.gov/40565164/
-PMID:40569117,title_only,exclude_proposed,Title-only screen: no eligible human blood-derived culture contrast indicated. Title: Plin2 Coordinates Immune and Metabolic Reprogramming in Lacrimal Gland Aging.,https://pubmed.ncbi.nlm.nih.gov/40569117/
+PMID:40569117,abstract,adjacent,"The abstract uses bulk and single-cell transcriptomics of young and aged mouse lacrimal glands to study age-related immune/metabolic changes. 'Plasma cells' are an immune-cell type, not a plasma-product intervention; retain as adjacent animal ageing context.",https://pubmed.ncbi.nlm.nih.gov/40569117/
 PMID:40571219,title_only,exclude_proposed,Title-only screen: no eligible human blood-derived culture contrast indicated. Title: TGF-beta1/IL-11 positive loop between renal tubular epithelial cell and fibroblast promotes the ectopic calcification of renal interstitial fibroblasts in rats.,https://pubmed.ncbi.nlm.nih.gov/40571219/
 PMID:40571227,title_only,exclude_proposed,Title-only screen: no eligible human blood-derived culture contrast indicated. Title: Mechanisms and synergistic effects of the active components of Xanthocerais lignum in inhibiting rheumatoid arthritis through the modulation of the biological behavior of synovial cells.,https://pubmed.ncbi.nlm.nih.gov/40571227/
 PMID:40571682,title_only,exclude_proposed,Title-only screen: no eligible human blood-derived culture contrast indicated. Title: Glomerular mesangial derived extracellular vesicles deteriorate diabetic kidney disease via miR-3147/PRKAR2B axis.,https://pubmed.ncbi.nlm.nih.gov/40571682/
@@ -17526,7 +17526,7 @@ PMID:41596532,title_only,exclude_proposed,Recombinant parasite protein intervent
 PMID:41601336,title_only,exclude_proposed,MSC administration in a mouse breast cancer model.,https://pubmed.ncbi.nlm.nih.gov/41601336/
 PMID:41602903,title_only,exclude_proposed,Observational circulating cell-free RNA diagnostics.,https://pubmed.ncbi.nlm.nih.gov/41602903/
 PMID:41610641,title_only,exclude_proposed,Macrophage-derived exosome therapy.,https://pubmed.ncbi.nlm.nih.gov/41610641/
-PMID:41614659,title_only,exclude_proposed,Macrophage/T-cell mechanism in myeloma.,https://pubmed.ncbi.nlm.nih.gov/41614659/
+PMID:41614659,abstract,adjacent,"The abstract studies FAPalpha-positive tumor-associated macrophages, plasma-cell malignancy and T-cell senescence in myeloma models. Plasma cells here are malignant hematologic cells, not plasma product; the models and recipients are outside scope. Retain as adjacent cancer-immunology context.",https://pubmed.ncbi.nlm.nih.gov/41614659/
 PMID:41616388,title_only,exclude_proposed,Cord MSC culture-derived exosomes treating keratinocytes.,https://pubmed.ncbi.nlm.nih.gov/41616388/
 PMID:41616419,title_only,exclude_proposed,Toddalia plant extract intervention.,https://pubmed.ncbi.nlm.nih.gov/41616419/
 PMID:41622130,title_only,exclude_proposed,Observational patient plasma protein associations.,https://pubmed.ncbi.nlm.nih.gov/41622130/
@@ -17576,7 +17576,7 @@ PMID:41744790,title_only,exclude_proposed,Genetically encoded fluorescent biosen
 PMID:41764542,title_only,exclude_proposed,Engineered PEEK biocomposite.,https://pubmed.ncbi.nlm.nih.gov/41764542/
 PMID:41766155,title_only,exclude_proposed,MSC immunomodulation in B and T cell recipients.,https://pubmed.ncbi.nlm.nih.gov/41766155/
 PMID:41771168,title_only,exclude_proposed,Titanium nanotube surface intervention.,https://pubmed.ncbi.nlm.nih.gov/41771168/
-PMID:41773742,title_only,exclude_proposed,Melatonin intervention.,https://pubmed.ncbi.nlm.nih.gov/41773742/
+PMID:41773742,abstract,adjacent,"The abstract tests melatonin/mitoEbselen against radiation-induced mitochondrial damage and senescence in human TIG-3 fibroblasts and mice. The intervention is a drug and irradiation model, not a human blood-derived culture product; retain as adjacent fibroblast-mechanism context.",https://pubmed.ncbi.nlm.nih.gov/41773742/
 PMID:41775033,title_only,exclude_proposed,Shixiang plaster intervention.,https://pubmed.ncbi.nlm.nih.gov/41775033/
 PMID:41777379,title_only,exclude_proposed,Drug-loaded albumin nanoparticles in fibrosis.,https://pubmed.ncbi.nlm.nih.gov/41777379/
 PMID:41779038,title_only,exclude_proposed,CARD8-AS1 molecular study without direct exposure to a human blood product stated.,https://pubmed.ncbi.nlm.nih.gov/41779038/
@@ -17653,7 +17653,7 @@ PMID:42033182,title_only,exclude_proposed,Traditional medicine formulation in ar
 PMID:42035552,title_only,exclude_proposed,Berberine pretreatment of dental pulp MSCs.,https://pubmed.ncbi.nlm.nih.gov/42035552/
 PMID:42041529,title_only,exclude_proposed,Liver stem-cell vesicles in animal fibrosis.,https://pubmed.ncbi.nlm.nih.gov/42041529/
 PMID:42042164,title_only,exclude_proposed,Recombinant BMP/VEGF-loaded scaffold.,https://pubmed.ncbi.nlm.nih.gov/42042164/
-PMID:42054980,title_only,exclude_proposed,Commentary on reporting in plastic surgery.,https://pubmed.ncbi.nlm.nih.gov/42054980/
+PMID:42054980,abstract,secondary_source_proposed,"The abstract identifies itself as a commentary proposing minimum reporting information for PRP/MSC biologics in plastic surgery. It is secondary/commentary material, not an eligible primary intervention study; retain for methods/background only.",https://pubmed.ncbi.nlm.nih.gov/42054980/
 PMID:42057118,title_only,exclude_proposed,MSC-derived vesicles in diminished ovarian reserve.,https://pubmed.ncbi.nlm.nih.gov/42057118/
 PMID:42057119,title_only,exclude_proposed,Rat cord MSC vesicles in rats.,https://pubmed.ncbi.nlm.nih.gov/42057119/
 PMID:42066571,title_only,exclude_proposed,Nucleopeptide physicochemical characterization.,https://pubmed.ncbi.nlm.nih.gov/42066571/
