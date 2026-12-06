@@ -2,7 +2,7 @@
   "status": "pilot_only_not_final_search",
   "study_register_rows": 222,
   "contrast_rows": 248,
-  "measurement_rows": 605,
+  "measurement_rows": 611,
   "link_assessment_rows": 264,
   "study_screen_status_counts": {
     "adjacent": 51,
@@ -13,26 +13,27 @@
   },
   "measurement_role_counts": {
     "function": 338,
+    "not_applicable": 6,
     "product_feature": 66,
     "recipient_state": 193,
     "safety_context": 8
   },
   "function_strength_counts": {
     "direct_cellular_performance": 207,
-    "not_assessed": 8,
-    "proximal_proxy": 111,
+    "not_assessed": 7,
+    "proximal_proxy": 112,
     "tissue_system_output": 12
   },
   "link_level_counts": {
-    "L0_unlinked": 153,
-    "L1_matched_group_response": 108,
+    "L0_unlinked": 152,
+    "L1_matched_group_response": 109,
     "L2_biological_unit_association": 3
   },
   "link_relation_counts": {
-    "co_response_only": 65,
+    "co_response_only": 66,
     "discordant_group_response": 5,
     "supported_concordance": 3,
-    "unresolved": 191
+    "unresolved": 190
   },
   "independent_association_or_prediction_rows": 3,
   "marker_domain_mentions": {
@@ -59,7 +60,7 @@
     "CRP": 1,
     "CST3": 1,
     "CellROX intracellular ROS (acute oxidative-stress response, not an ageing-specific marker)": 1,
-    "DNA damage": 1,
+    "DNA damage": 2,
     "DNAm_clock": 1,
     "DNAm_clocks": 1,
     "ECM proteins": 1,
@@ -131,7 +132,7 @@
     "ROS": 10,
     "RUNX2": 1,
     "SA-beta-gal": 16,
-    "SASP": 2,
+    "SASP": 3,
     "SA_beta_gal": 30,
     "SIRT1": 2,
     "SOD": 1,
@@ -168,6 +169,7 @@
     "cell area": 1,
     "cell cycle": 1,
     "cell death": 1,
+    "cell-cycle": 1,
     "cell-cycle transcription": 1,
     "cell_cycle": 2,
     "cell_cycle_signalling in separate models": 1,
@@ -331,6 +333,7 @@
     "BrdU incorporation": 1,
     "BrdU_DNA_synthesis": 1,
     "CCK-8": 5,
+    "CCK-8 metabolic/proliferation proxy": 1,
     "CCK-8 proxy": 1,
     "CCK8": 6,
     "CCK8_growth_proxy": 1,
@@ -569,7 +572,7 @@
     "population_doublings": 4,
     "procollagen": 1,
     "product cytokines": 1,
-    "proliferation": 15,
+    "proliferation": 14,
     "proliferation (title-level only)": 1,
     "proliferation_index": 1,
     "proline_transport": 1,
@@ -582,7 +585,6 @@
     "rat_wound_healing": 1,
     "re-epithelialization": 1,
     "repair": 1,
-    "repair_claim": 1,
     "replicative lifespan": 1,
     "replicative_lifespan": 1,
     "resazurin": 1,
