@@ -8,7 +8,7 @@ The Cambridge HALOS iCASE compares culture conditions for human cells from donor
 
 ## Project status
 
-**Ongoing evidence map; the preliminary conclusion is not a completed systematic review.** As of 6 December 2026, archived searches returned 33,428 hits. The screening queue contains 19,648 citations before exact-alias reconciliation (19,593 working citations after exact aliases). The current prioritization ranks 292 records in priority levels 1–3; these are ranking bands, not a count of records awaiting review. Human adjudication and independent review are still pending.
+**Ongoing evidence map; the preliminary conclusion is not a completed systematic review.** As of 6 December 2026, archived searches returned 33,428 hits. The database screening queue contains 19,648 citations before exact-alias reconciliation (19,593 working citations after exact aliases). The current eligibility table covers 19,726 unique records, including supplementary sources; 248 await full text and 47 remain eligibility-unclear. Human adjudication and independent review are still pending.
 
 The current evidence supports a cautious point: several same-contrast group comparisons show that a senescence-associated readout and a cell performance or health readout may move in different directions. The register does not yet establish a donor-level association or independent prediction between recipient-cell ageing markers and function, and it cannot support general numeric marker weights. [Stage-one conclusion](results/stage-1-conclusion-2026-12-06-zh.md)
 

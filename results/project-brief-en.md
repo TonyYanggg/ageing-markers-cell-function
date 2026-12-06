@@ -27,7 +27,7 @@ The preliminary conclusion is that a single “younger-looking” marker should 
 
 ## Current limits and next work
 
-Formal database searches are archived: 33,428 query hits yielded a queue of 19,648 citations before exact-alias reconciliation (19,593 working citations after exact aliases). Current prioritization places 292 records in levels 1–3; these ranking bands do not mean all 292 are awaiting review. Human sign-off and independent reviewer checks are pending. The current evidence map is therefore a preliminary, single-reviewer assessment, not a completed systematic review. The next milestones are to complete full-text decisions, reconcile denominators across sources, audit every headline example and run an independent check of selection and critical extraction fields. Any agent-assisted extraction should be evaluated against a human-verified set before its accuracy is claimed.
+Formal database searches are archived: 33,428 query hits yielded a database queue of 19,648 citations before exact-alias reconciliation (19,593 working citations after exact aliases). The current eligibility table covers 19,726 unique records including supplementary sources; 248 await full text and 47 remain eligibility-unclear. Human sign-off and independent reviewer checks are pending. The current evidence map is therefore a preliminary, single-reviewer assessment, not a completed systematic review. The next milestones are to complete full-text decisions, reconcile denominators across sources, audit every headline example and run an independent check of selection and critical extraction fields. Any agent-assisted extraction should be evaluated against a human-verified set before its accuracy is claimed.
 
 ## Reproducibility and contribution
 
