@@ -1,6 +1,6 @@
 # Biomarker responses and functional outcomes in human cell culture
 
-**Independent, AI-assisted evidence map led by Zhou Yang**  
+**Independent, AI-assisted evidence map led by Zhou Yang**
 **Status: ongoing; preliminary synthesis, 6 December 2026**
 
 ## Research question
