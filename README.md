@@ -1,6 +1,32 @@
 # Biomarker responses and functional outcomes in human cell culture
 
-## Current working outputs
+**An independent, AI-assisted evidence-mapping project led by Zhou Yang.** The project asks whether ageing-associated measurements in human fibroblasts and mesenchymal stromal/stem cells change in parallel with measured function after exposure to human blood-derived culture products.
+
+## Why this question matters
+
+The Cambridge HALOS iCASE compares culture conditions for human cells from donors of different ages, including growth, regenerative function and epigenetic ageing features. This project maps what published human-cell studies can currently tell us about interpreting marker changes alongside cell performance. It cannot establish whether a proprietary HALOS formulation works. [Cambridge iCASE brief](https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-ics27-sci-ch1)
+
+## Project status
+
+**Ongoing evidence map; the preliminary conclusion is not a completed systematic review.** As of 6 December 2026, archived searches returned 33,428 hits. The screening queue contains 19,648 citations before exact-alias reconciliation (19,593 working citations after exact aliases). The current prioritization ranks 292 records in priority levels 1–3; these are ranking bands, not a count of records awaiting review. Human adjudication and independent review are still pending.
+
+The current evidence supports a cautious point: several same-contrast group comparisons show that a senescence-associated readout and a cell performance or health readout may move in different directions. The register does not yet establish a donor-level association or independent prediction between recipient-cell ageing markers and function, and it cannot support general numeric marker weights. [Stage-one conclusion](results/stage-1-conclusion-2026-12-06-zh.md)
+
+## What is being compared
+
+The evidence map includes all eligible recipient-state markers to reduce selection bias. An exploratory deep-dive emphasis is senescence-associated readouts (for example, SA-β-gal and p16/p21) alongside separately reported functional outcomes. DNA-methylation and epigenetic-age measures remain a distinct iCASE-relevant subgroup; current coverage is sparse, so they are mapped descriptively rather than used for a pooled claim. This emphasis was identified after the feasibility pilot and does not replace the protocol's broader prespecified map.
+
+Product composition, recipient-cell state and measured function are recorded as separate outcome classes. Links are graded from unlinked evidence (L0), through matched group co-response (L1), to biological-unit association (L2) and independent prediction (L3). Expansion, survival, clonogenicity, migration, differentiation and repair are kept as different endpoints.
+
+## Start here
+
+- [One-page project brief](results/project-brief-en.md)
+- [Preliminary stage-one conclusion](results/stage-1-conclusion-2026-12-06-zh.md)
+- [Protocol and eligibility criteria](protocol.md)
+- [Screening flow and current counts](results/screening-flow.md)
+- [Machine-readable evidence tables](data/)
+
+## Detailed working files
 
 - [Research report draft in Chinese](results/research-report-zh.md), [English iCASE abstract](results/icase-abstract-en.md), and [readout recommendations](results/readout-recommendations.md)
 - [Screening ledger](results/screening-ledger.csv), [flow](results/screening-flow.md), and [source adjudication](results/duplicate-adjudication.csv)
