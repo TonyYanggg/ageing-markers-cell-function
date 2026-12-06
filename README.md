@@ -22,6 +22,7 @@ Product composition, recipient-cell state and measured function are recorded as 
 
 - [One-page project brief](results/project-brief-en.md)
 - [Preliminary stage-one conclusion](results/stage-1-conclusion-2026-12-06-zh.md)
+- [Priority full-text audit of six unresolved records](results/priority-full-text-audit-2026-12-06.md)
 - [Protocol and eligibility criteria](protocol.md)
 - [Screening flow and current counts](results/screening-flow.md)
 - [Machine-readable evidence tables](data/)
