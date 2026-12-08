@@ -4,7 +4,7 @@
 
 ## Why this question matters
 
-The Cambridge HALOS iCASE compares culture conditions for human cells from donors of different ages, including growth, regenerative function and epigenetic ageing features. This project maps what published human-cell studies can currently tell us about interpreting marker changes alongside cell performance. It cannot establish whether a proprietary HALOS formulation works. [Cambridge iCASE brief](https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-ics27-sci-ch1)
+This is a self-initiated project motivated by an interest in how ageing-associated measurements relate to cell performance. It maps what published human-cell studies can and cannot tell us about interpreting marker changes alongside function. It does not test a specific product or formulation.
 
 ## Project status
 
@@ -14,7 +14,7 @@ The current evidence supports a cautious point: several same-contrast group comp
 
 ## What is being compared
 
-The evidence map includes all eligible recipient-state markers to reduce selection bias. An exploratory deep-dive emphasis is senescence-associated readouts (for example, SA-β-gal and p16/p21) alongside separately reported functional outcomes. DNA-methylation and epigenetic-age measures remain a distinct iCASE-relevant subgroup; current coverage is sparse, so they are mapped descriptively rather than used for a pooled claim. This emphasis was identified after the feasibility pilot and does not replace the protocol's broader prespecified map.
+The evidence map includes all eligible recipient-state markers to reduce selection bias. An exploratory deep-dive emphasis is senescence-associated readouts (for example, SA-β-gal and p16/p21) alongside separately reported functional outcomes. DNA-methylation and epigenetic-age measures remain a distinct subgroup; current coverage is sparse, so they are mapped descriptively rather than used for a pooled claim. This emphasis was identified after the feasibility pilot and does not replace the protocol's broader prespecified map.
 
 Product composition, recipient-cell state and measured function are recorded as separate outcome classes. Links are graded from unlinked evidence (L0), through matched group co-response (L1), to biological-unit association (L2) and independent prediction (L3). Expansion, survival, clonogenicity, migration, differentiation and repair are kept as different endpoints.
 
@@ -29,7 +29,7 @@ Product composition, recipient-cell state and measured function are recorded as 
 
 ## Detailed working files
 
-- [Research report draft in Chinese](results/research-report-zh.md), [English iCASE abstract](results/icase-abstract-en.md), and [readout recommendations](results/readout-recommendations.md)
+- [Research report draft in Chinese](results/research-report-zh.md), [English project abstract](results/independent-project-abstract-en.md), and [readout recommendations](results/readout-recommendations.md)
 - [Screening ledger](results/screening-ledger.csv), [flow](results/screening-flow.md), and [source adjudication](results/duplicate-adjudication.csv)
 
 To regenerate the derived queue and flow from the project directory:
@@ -48,7 +48,7 @@ The ledger is generated from the archived queue, the existing cord triage and th
 
 All 425 records returned by the formal cord-product searches have a provisional decision at title level or deeper. Six open full texts from the original Europe PMC subset were locally archived. See results/screening-ledger.csv, results/cord-fulltext-notes.md and results/calibration-review.md. The Jeong publisher page lists two supplements. Both download requests returned HTTP 403.
 
-This is a separate, reproducible research project in the HALOS workspace. It asks whether ageing-associated molecular or cellular measurements change in parallel with measured function after human blood-derived culture interventions, and how often that relationship has actually been tested.
+This is a self-initiated, reproducible research project. It asks whether ageing-associated molecular or cellular measurements change in parallel with measured function after human blood-derived culture interventions, and how often that relationship has actually been tested.
 
 The primary population is human fibroblasts and mesenchymal stromal/stem cells. Umbilical cord blood products are a prespecified focus. Cord blood, cord blood plasma, cord blood platelet-rich plasma, platelet lysate, adult plasma and adult serum are distinct exposures throughout the project.
 
@@ -111,7 +111,7 @@ Python standard library is sufficient for the scripts. Search dates, counts, exp
 
 ## Reporting boundaries
 
-The project is independent of the University of Cambridge, the Herzog laboratory and HALOS Biosciences. Public literature cannot establish the efficacy of a proprietary HALOS formulation. A product-composition marker is a candidate predictor only if its relationship to an outcome has been tested at the appropriate biological-unit level. Correlation, co-response and causation will be reported as different kinds of evidence.
+The project is an independent literature-based research effort and is not affiliated with a laboratory or product developer. Public literature cannot establish the efficacy of any untested proprietary formulation. A product-composition marker is a candidate predictor only if its relationship to an outcome has been tested at the appropriate biological-unit level. Correlation, co-response and causation will be reported as different kinds of evidence.
 
 The five-day window is an initial delivery target, not a reason to call an incomplete search complete. Publication suitability requires a completed search, verified records, human review of claims and, before formal submission, an independent second reviewer for screening and critical extraction checks.
 

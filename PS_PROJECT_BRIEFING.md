@@ -8,7 +8,7 @@
 
 - Draft only from the facts and sources in this document. Do not invent personal motivations, wet-lab work, coding ownership, findings, impact, supervisor feedback, institutional affiliation or company access.
 - Keep Zhou's contribution distinct from AI assistance. The project is owner-led and AI-assisted; AI tools supported literature discovery, screening triage, extraction drafts, code and documentation. The owner directed the question and scope and challenged claims that exceeded the evidence. Do not claim that Zhou personally wrote all code or manually verified every record.
-- Describe this as an **independent project relevant to the Cambridge HALOS iCASE**, not as a Cambridge, HALOS or company-sponsored project. It does not test a proprietary HALOS formulation.
+- Describe this as a **self-initiated, independent interest project**. Do not connect it to a specific doctoral project, institution, laboratory or company.
 - Do not call it a completed systematic review, a validated biomarker study, or proof of rejuvenation. The eligibility review, full-text work, human sign-off and independent checking remain incomplete.
 - Do not claim that the evidence proves an ageing biomarker predicts function or supports a universal biomarker score. It does not.
 - If discussing the computational workflow, say it is **autoresearch-inspired and bounded**. Do not imply that Karpathy's upstream benchmark or an autonomous discovery agent conducted the biological analysis.
@@ -19,7 +19,7 @@
 **Working title:** *Biomarker responses and functional outcomes in human cell culture*  
 **Project lead:** Zhou Yang  
 **Project type:** Independent, AI-assisted computational evidence map and focused literature synthesis.  
-**Relevance:** The Cambridge HALOS iCASE publicly describes comparing culture conditions in human cells from donors across ages, with outcomes including growth, regenerative function and epigenetic-age features. This project asks how prior human-cell literature links ageing-associated measurements to functional outcomes. It can inform experimental design and interpretation; it cannot establish whether HALOS's products work. [Cambridge project description](https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-ics27-sci-ch1)
+**Motivation:** The project grew from an independent interest in ageing biology and in whether molecular or cellular ageing readouts actually correspond to useful cell performance. It asks how prior human-cell literature has linked these measurements and what evidence is still missing.
 
 ### One-sentence description
 
@@ -87,7 +87,7 @@ The best-supported conclusion is methodological rather than a universal biologic
 - Three relation rows are classified as biological-unit associations (L2), but none is a paired recipient-cell ageing-marker/function association; they relate product features to cell responses.
 - Five rows are coded as group-level discordant; three concern ageing/state-marker comparisons and two concern wound-remodelling transcripts, which are not senescence markers. Row counts are not independent-study prevalence estimates.
 - The current corpus cannot estimate how common discordance is across all eligible studies and does not justify universal numerical marker weights or a trained prediction model.
-- For the HALOS context, the practical design implication is to define the desired function first, then measure the relevant cellular state and direct function side by side in the same independent donor/product units and at compatible timepoints. Record denominators for per-well assays and separately validate candidates in independent donors.
+- The practical design implication for future cell-culture studies is to define the desired function first, then measure the relevant cellular state and direct function side by side in the same independent donor/product units and at compatible timepoints. Record denominators for per-well assays and separately validate candidates in independent donors.
 
 ## Zhou Yang's documented contribution and AI assistance
 
@@ -112,7 +112,7 @@ Use this as a factual sequence, not as a ready-made paragraph:
 2. **Action:** Zhou turned that concern into an evidence-mapping question about human blood-derived interventions and recipient-cell ageing markers versus measured performance.
 3. **Reasoning:** Rather than count markers as equally informative or assume “younger” means “better,” the project separates product composition, recipient-cell state and distinct functional outcomes, then grades the evidence from group co-response to independent prediction.
 4. **Concrete learning:** The source-checked Caseiro and Becherucci examples required qualifying the tempting headline: one is an assay-denominator warning; the other compares manufacturing expansion with senescence-state readouts, not tissue repair.
-5. **Connection to HALOS:** This work motivates measuring the intended function alongside candidate state markers, with matched biological units, explicit assay denominators and independent donor validation. It shows how computational evidence synthesis can sharpen a wet-lab product-screening design, while not claiming to test HALOS itself.
+5. **Why it matters:** This work motivates measuring the intended function alongside candidate state markers, with matched biological units, explicit assay denominators and independent donor validation. It shows how computational evidence synthesis can sharpen future wet-lab study design without claiming to test a particular product.
 
 ## Safe claim bank
 
@@ -122,7 +122,7 @@ Use this as a factual sequence, not as a ready-made paragraph:
 | “I developed/refined the question and evidence framework with AI-assisted support…” | “I independently screened 19,648 papers…” |
 | “I assembled a structured register with 222 study/review records, 248 contrasts, 611 outcome rows and 264 link assessments.” | “I analysed 222 independent studies” or presenting the row totals as effect estimates |
 | “The current map contains group-level examples of co-response and mismatch, but no recipient-ageing-marker/function evidence at L2/L3.” | “I proved that ageing biomarkers are unreliable” or “SA-β-gal predicts cell function” |
-| “The work suggests a testable design principle for future HALOS-relevant experiments.” | “My findings validated or improved HALOS's product.” |
+| “The work suggests a testable design principle for future ageing-focused cell-culture studies.” | “My findings validated or improved a particular company's product.” |
 | “I used an autoresearch-inspired bounded workflow for transparent processing checks.” | “I used autonomous AI to discover biological mechanisms” or “I ran Karpathy's model-training benchmark.” |
 
 ## Current limitations and next steps
@@ -147,4 +147,4 @@ Use this as a factual sequence, not as a ready-made paragraph:
 - [Readout recommendations for a future experiment](results/readout-recommendations.md)
 - [Machine-readable evidence tables](data/)
 
-**Suggested prompt to the next assistant:** “Use this briefing as a source of facts for a personal statement about my fit for the Cambridge HALOS iCASE. First ask me for the target course/word limit and relevant personal experiences if missing. Keep my contribution separate from AI-assisted tasks, make no claim that I performed wet-lab experiments, and do not describe this ongoing evidence map as a completed systematic review or proof that any HALOS product works. Show me the evidence-to-sentence mapping before producing a final draft.”
+**Suggested prompt to the next assistant:** “Use this briefing as a source of facts for my personal statement. First ask me for the target course/word limit and relevant personal experiences if missing. Present this as my self-initiated interest project. Keep my contribution separate from AI-assisted tasks, make no claim that I performed wet-lab experiments, and do not describe this ongoing evidence map as a completed systematic review or proof that a proprietary product works. Do not link the project to a particular lab, programme or company. Show me the evidence-to-sentence mapping before producing a final draft.”

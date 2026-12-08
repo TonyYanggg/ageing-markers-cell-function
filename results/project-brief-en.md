@@ -7,9 +7,9 @@
 
 When human fibroblasts or mesenchymal stromal/stem cells are exposed to human blood-derived culture products, how often are recipient-cell ageing markers evaluated alongside measured function? When outcomes are reported in the same experiment, do they co-respond, disagree, or remain unlinked—and at what biological level?
 
-## Relevance to the Cambridge HALOS iCASE
+## Motivation
 
-The iCASE compares human cells from donors across age ranges under different culture conditions, measuring growth, function and ageing features including DNA methylation. This evidence map asks what published studies can and cannot tell us about interpreting those readouts together. It can inform the choice and interpretation of future experiments; it cannot establish efficacy of a proprietary HALOS formulation. [Cambridge project description](https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-ics27-sci-ch1)
+This self-initiated project grew from an interest in ageing biology and in whether molecular or cellular ageing measurements actually correspond to useful cell performance. It maps what published studies can and cannot tell us about interpreting those readouts together. It does not test a specific product or formulation.
 
 ## Design
 
@@ -17,7 +17,7 @@ The iCASE compares human cells from donors across age ranges under different cul
 - Keep cord blood, cord plasma, cord PRP, platelet lysate, adult plasma and adult serum distinct.
 - Extract product features, recipient-cell state markers and measured functions separately, preserving source location, timing and replicate hierarchy.
 - Grade each candidate relationship as L0 (not linkable), L1 (matched group response), L2 (paired biological-unit association) or L3 (independent prediction). Do not treat group co-response as correlation or prediction.
-- Map all eligible marker families to limit selection bias. As an **exploratory, post-pilot emphasis**, examine senescence-associated readouts such as SA-β-gal and p16/p21 alongside functional outcomes, with each functional domain kept separate. Report DNA-methylation/epigenetic-age measures as a distinct iCASE-relevant subgroup because current evidence is sparse.
+- Map all eligible marker families to limit selection bias. As an **exploratory, post-pilot emphasis**, examine senescence-associated readouts such as SA-β-gal and p16/p21 alongside functional outcomes, with each functional domain kept separate. Report DNA-methylation/epigenetic-age measures as a distinct subgroup because current evidence is sparse.
 
 ## Preliminary evidence and interpretation
 

@@ -18,9 +18,9 @@ A pair of opposite raw measurement directions is from late treatment of etoposid
 
 **Project decision:** proceed to the full comparative evidence map because the pilot provisionally meets the protocol's initial feasibility gate. Keep the scope descriptive until the search and screening are complete; do not calculate marker weights or imply product efficacy.
 
-## Why this question fits the iCASE context
+## Why this question matters
 
-The Cambridge project brief describes human cells from donors of different ages, culture-condition comparisons, growth and regenerative-function outcomes, and DNA methylation measurements. A dry-lab map of when ageing markers have been tested alongside cell performance can help specify which readouts are interpretable and what evidence a future culture-condition decision would need. It cannot determine whether a proprietary HALOS formulation works. [Cambridge iCASE project brief](https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-ics27-sci-ch1)
+A dry-lab map of when ageing markers have been tested alongside cell performance can help specify which readouts are interpretable and what evidence a future culture-condition decision would need. It cannot determine whether a proprietary formulation works without direct evidence on that formulation.
 
 The evidence register keeps three questions separate: what is in the product, what state the recipient cell enters, and what the cell demonstrably does. Umbilical-cord plasma, cord-blood platelet lysate, adult plasma, adult serum, and platelet-rich plasma remain distinct exposures.
 

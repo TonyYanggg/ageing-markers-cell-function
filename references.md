@@ -4,7 +4,6 @@ This list anchors the pilot claims. “Checked” refers to bibliographic identi
 
 ## Project fit
 
-- Cambridge Biosciences DTP, ICS27-SCI-CH1, “Rejuvenation in a dish: elucidating the functional and epigenetic effects of lab-grown human foetal plasma on ageing human cells.” [Official project description](https://bbsrcdtp.lifesci.cam.ac.uk/project-reference-ics27-sci-ch1). It specifies human cells including skin fibroblasts and stem-cell populations, culture-condition comparisons, growth/function and DNA methylation/epigenetic ageing.
 
 ## Primary human-cell evidence
 
